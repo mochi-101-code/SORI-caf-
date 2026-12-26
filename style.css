@@ -2138,7 +2138,7 @@ html {
 
     /* -- RÆKKEFØLGEN PÅ INFOKORTENE PÅ BESØG OS-SIDEN -- */
     .besoeg-sektion {
-        padding: 40px 16px 0px; /* Mindre bund-padding ned mod scroll-knappen */
+        padding: 40px 16px 24px; /* Mindre bund-padding ned mod scroll-knappen */
         margin-top: 20px;
         margin-bottom: 0; /* Fjerner det ekstra tomme mellemrum før scroll-knappen */
     }
