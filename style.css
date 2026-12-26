@@ -2264,6 +2264,8 @@ html {
   .menu-cards-grid.grid-4 {
     display: flex !important; /* Ændrer layoutet fra grid til flex, så kortene placeres ved siden af hinanden. !important sikrer, højere prioritet end andre CSS-regler. */
 
+    align-items: stretch; /* Sikrer at alle kort i swipe-rækken strækkes til præcis samme højde */
+
     flex-wrap: nowrap; /* Forhindrer kortene i at hoppe ned på en ny linje, så de bliver på én vandret række. */
 
     overflow-x: auto; /* Gør det muligt at swipe vandret mellem menukortene, når de ikke alle kan være på skærmen. */
