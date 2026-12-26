@@ -844,6 +844,8 @@ html {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.20); /* Tilføjer en diskret skygge. */
   font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
   color: #2E3A2A; /* Bestemmer tekstens farve. */
+  box-sizing: border-box;
+  padding: 28px 18px:
 }
 
 /* Overskriften for tilvalgsboksen. */
@@ -852,7 +854,8 @@ html {
   font-weight: 700; /* Gør overskriften fed. */
   margin: 0 0 28px 0; /* Fjerner standardmargener og skaber afstand under overskriften. */
   font-family: 'Cormorant Garamond', Georgia, serif; /* Vælger skrifttypen til overskriften. */
-  line-height: normal; /* Linjeafstanden er normal */
+  line-height: 1.2; /* Linjeafstanden er normal */
+  overflow-wrap: break-word;  
 }
 
 /* Skaber afstand mellem de enkelte tilvalg. */
