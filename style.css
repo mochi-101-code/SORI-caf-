@@ -2136,23 +2136,24 @@ html {
 
 
 
-/* -- rækkefølgen på infokorten på besøg os siden -- */
-
-@media (max-width: 768px) {
-    /* 1. Gør hoved-containeren til en lodret flex-boks */
-    .besoeg-grid { /* Tjek at dette klassenavn matcher din ydre container */
-        display: flex;
-        flex-direction: column;
-        gap: 24px; /* Afstand mellem boksene på mobil */
+    /* -- RÆKKEFØLGEN PÅ INFOKORTENE PÅ BESØG OS-SIDEN -- */
+    .besoeg-sektion {
+        padding: 40px 16px 24px; /* Mindre bund-padding ned mod scroll-knappen */
+        margin-top: 20px;
+        margin-bottom: 0; /* Fjerner det ekstra tomme mellemrum før scroll-knappen */
     }
 
-    /* 2. Opløs kolonnerne visuelt på mobil, så deres indhold kan blandes */
+    .besoeg-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
     .besoeg-venstre,
     .besoeg-hoejre {
         display: contents;
     }
 
-    /* 3. Bestem den præcise rækkefølge på mobil */
     .besoeg-venstre .info-kort:nth-child(1) {
         order: 1; /* Boks 1: Find os */
     }
@@ -2171,113 +2172,69 @@ html {
 
     .event-kort {
         order: 5; /* Boks 4: Arrangementer & Events */
+        padding-bottom: 110px; /* Lidt strammere bund i event-kortet på mobil */
     }
 
-}
 
-
-
-
-
-/* -- FOOTER -- */
-
+    /* -- FOOTER -- */
     .site-footer {
-
-        padding: 50px 22px; /* Reducerer footerens indvendige afstand på mobil. */
-
-        overflow-x: hidden; /* Skjuler indhold, der går ud over footerens vandrette kanter. */
-
+        padding: 50px 22px;
+        overflow-x: hidden;
     }
 
     .footer-top {
-
-        display: flex; /* Bruger Flexbox til at organisere logo og copyright. */
-
-        flex-direction: column; /* Placerer logo og copyright under hinanden. */
-
-        align-items: center; /* Centrerer logo og copyright vandret. */
-
-        text-align: center; /* Centrerer teksten, også hvis den fylder flere linjer. */
-
-        gap: 14px; /* Tilføjer afstand mellem logo og copyright. */
-
-        padding-bottom: 24px; /* Tilføjer afstand under footerens øverste indhold. */
-
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        padding-bottom: 24px;
     }
 
     .footer-logo img {
-
-        height: 48px; /* Reducerer logoets højde i footeren. */
-
-        margin: 0 auto; /* Centrerer logoet vandret. */
-
+        height: 48px;
+        margin: 0 auto;
     }
 
     .footer-copyright {
-
-        font-size: 14px; /* Reducerer copyright-tekstens størrelse. */
-
-        width: 100%; /* Lader copyright-teksten fylde hele bredden. */
-
-        text-align: center; /* Centrerer copyright-teksten. */
-
+        font-size: 14px;
+        width: 100%;
+        text-align: center;
     }
-
 
     .footer-divider {
-
-        margin-bottom: 30px; /* Tilføjer afstand under den vandrette skillelinje. */
-
+        margin-bottom: 30px;
     }
 
-  .site-footer .footer-info {
-    
-        display: flex !important; /* Ændrer footerens informationslayout til Flexbox og overskriver tidligere display-regler. */
-
-        flex-direction: column !important; /* Placerer footerens informationer lodret under hinanden. */
-
-        gap: 28px; /* Tilføjer afstand mellem informationsområderne. */
-        
-        width: 100%; /* Lader informationsområdet fylde hele bredden. */
-        
-        text-align: left; /* Venstrejusterer informationsteksten. */
-
+    .site-footer .footer-info {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px;
+        width: 100%;
+        text-align: left;
     }
 
     .site-footer .footer-block,
-
     .site-footer .footer-events {
-
-        width: 100% !important; /* Sørger for, at begge områder fylder hele bredden. */
-
-        max-width: 100% !important; /* Fjerner eventuelle begrænsninger på bredden. */
-
-        grid-column: auto !important; /* Nulstiller tidligere placering i CSS Grid. */
-
-        grid-row: auto !important; /* Nulstiller tidligere placering i CSS Grid. */
-
-        font-size: 15px; /* Tilpasser tekststørrelsen i footerens informationsområder. */
-
+        width: 100% !important;
+        max-width: 100% !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        font-size: 15px;
     }
 
     .footer-heading {
-
-        font-size: 18px; /* Tilpasser overskrifternes størrelse i footeren. */
-
+        font-size: 18px;
     }
-    
+
+    /* -- SCROLL TIL TOPPEN KNAP -- */
     .scroll-top-bar {
-
-        padding: 16px 16px; /* Angiver indvendig afstand omkring scroll-to-top-knappen. */
-
+        padding: 12px 16px 20px; /* Tættere på indholdet over den */
     }
 
     .scroll-top-btn {
-
-        width: 60px; /* Giver scroll-to-top-knappen en bredde på 60px. */
-     
-        height: 60px; /* Giver scroll-to-top-knappen en højde på 60px. */
-
+        width: 60px;
+        height: 60px;
     }
 }
 
