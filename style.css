@@ -337,7 +337,7 @@
     flex: 1; /* Lader tekstområdet fylde den resterende plads i kortet */
     display: flex; /* Bruger Flexbox til at organisere teksten */
     flex-direction: column; /* Placerer tekstens elementer lodret */
-    justify-content: space-between; /* Fordeler indholdet, så der kommer afstand mellem elementerne */
+    justify-content: flex-start; /* Samler titel og beskrivelse pænt øverst */ 
 }
 
 /* Styling af navnet på retten */
@@ -364,6 +364,7 @@
     font-size: 24px; /* Bestemmer prisens skriftstørrelse */
     font-weight: 600; /* Gør prisen halvfed */
     color: #253326; /* Giver prisen en mørkegrøn farve */
+    margin-top: auto; /* Skubber prisen helt ned i bunden af alle kortene */
     align-self: flex-end; /* Placerer prisen i nederste højre hjørne af kortet */
 }
 
