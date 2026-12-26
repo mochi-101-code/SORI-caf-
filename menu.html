@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<!-- Fortæller browseren af koden er skrevet i HTML. Dette sikrer at browserne fortolker koden korrekt. -->
+
+<html lang="da">
+<!-- Fortæller browseren og søgemaksinerne, at hjemmeisdens primære sprog er dansk.  -->
+
+<head>
+<!-- Starter dokumentets head-sektion, hvor man placerer metadata og information om hjemmesiden, som ikke vsies direkte på slee siden. -->
+
+    <meta charset="UTF-8">
+    <!-- Angiver tegnkodningen UTF-8, så danske bogstaver som "æ, ø og å", samt specialtegn vises korrekt. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gør hjemmesiden responsiv, ved at tilpasse visningen til skærmens bredde. -->
+    <!-- initial-scale=1.0 sikrer, at siden starter med normal zoom. -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Forbinder HTML-dokumentet med det eksterne CSS-stylesheet, hvor hjemmesidens visuelle design er defineret. -->
+    <!-- Det gør det muligt at adskille struktur og indhold fra styling og layout. -->
+
+    
+    <title>SORI CAFÉ - Menu</title>
+    <!-- Angiver sidens titel, som vises i browserens faneblad. -->
+    <!-- Titlen hjælper også søgemaskiner med at forstå sidens indhold. -->
+
+</head>
+<!-- Lukker head-sektionen og markerer afslutningen på dokumentets metadata og øvrige indstillinger. -->
+
+<body>
+<!-- Starter body-sektionen, hvor alt det synlige indhold på hjemmesiden placeres, eksempelvis navigation, billeder, tekst, knapper og sektioner. -->
+
+
+
+
+
+<!-- #region SEKTION 1: HEADER OG NAVIGATION -->
+
+<header>
+<!-- Indeholder sidens øverste område med logo og navigation -->
+
+  <div class="navbar">
+    <!-- Samler logo, navigation og mobilmenu i én navigationsbar -->
+
+    <a href="index.html" class="logo"> 
+    <!-- Gør logoet klikbart og linker tilbage til forsiden -->
+
+      <img src="Images/logo.png" alt="SORI Logo">
+      <!-- Viser SORI-logoet og beskriver billedet for skærmlæsere -->
+
+    </a>
+    <!-- Afslutter logo (Det klikbare logo, der fører linket tilbage til forsiden -->
+
+
+
+
+
+    <!-- 1. COMPUTERMENU -->
+
+    <nav class="nav-links">
+    <!-- Indeholder navigationen, som vises på større skærme (desktop) -->
+
+      <a href="index.html">Forside</a> 
+      <!-- Linker til hjemmesidens forside -->
+
+      <a href="menu.html" class="active">Menu</a>
+      <!-- Linker til menusiden og markerer den som den aktive side -->
+
+      <a href="besoeg-os.html">Besøg os</a>
+      <!-- Linker til siden med information om caféens placering og besøg -->
+
+    </nav>
+    <!-- Afslutter nav-links (navigationen som vises på større skærme (desktop)) -->
+
+
+
+
+    <!-- CHECKBOX TIL MOBILMENUEN -->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <!-- Bruges til at åbne og lukke mobilmenuen ved hjælp af CSS -->
+
+    <label for="menu-toggle" class="burger-btn" aria-label="Åbn menu">☰</label>
+    <!-- Fungerer som klikbar knap til at åbne mobilmenuen -->
+
+    <div class="mobile-menu-overlay">
+    <!-- Opretter det område, som vises, når mobilmenuen åbnes -->
+
+      <label for="menu-toggle" class="close-btn" aria-label="Luk menu">✕</label>
+      <!-- Fungerer som luk-knap til mobilmenuen -->
+
+
+
+
+       <!-- NAVIGATION INDE I MOBILMENUEN -->
+
+        <nav class="mobile-nav-list">
+        <!-- Indeholder navigationens links på mobilversionen. -->
+        
+
+
+
+        <a href="index.html" class="mobile-nav-item">
+        <!-- Linker til forsiden i mobilmenuen -->
+
+          <span>Forside</span>
+          <!-- Viser teksten "Forside" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til forsiden i mobilmenuen) -->
+
+
+
+
+        <a href="menu.html" class="mobile-nav-item">
+        <!-- Linker til menusiden i mobilmenuen -->
+
+          <span>Menu</span>
+          <!-- Viser teksten "Menu" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til menusiden i mobilmenuen) -->
+
+
+
+
+        <a href="besoeg-os.html" class="mobile-nav-item">
+        <!-- Linker til besøg os-siden i mobilmenuen -->
+
+          <span>Besøg os</span>
+          <!-- Viser teksten "Beøsg os" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til besøg os-siden i mobilmenuen) -->
+
+      </nav>
+      <!-- Afslutter mobile-nav-list (Navigationens links på mobilversionen) -->
+
+    </div>
+    <!-- Afslutter mobile-meni-overlay (Det område, som vises, når mobilmenuen åbnes) -->
+
+  </div>
+  <!-- Afslutter navbar (Navigationsbaren) -->
+
+</header>
+<!-- Afslutter header (Indeholder sidens øverste område med logo og navigation) -->
+
+<!-- "#endregion" -->
+
+
+
+
+
+<!-- #region SEKTION 2: HERO -->
+
+<main> 
+<!-- Samler alt det primære indhold på menu-siden -->
+
+<section class="hero">
+<!-- Opretter sidens hero-sektion med stort baggrundsbillede og overskrift -->
+
+  <img src="Images/Menu images/hero-menu.png" alt="bjergbillede-beige" class="Hero-menu">
+  <!-- Viser hero-billedet, som skaber sidens visuelle førstehåndsindtryk -->
+
+  <div class="hero-content">
+    <!-- Samler teksten, der placeres ovenpå hero-biledet -->
+    
+    <h1 class="hero-title">Menuoversigt</h1> 
+    <!-- Viser sidens primære overskrift. -->
+    
+     <p class="hero-subtitle">Koreanske rødder. Dansk twist.</p> 
+     <!-- Viser en kort tekst, der beskriver caféens madkoncept. -->
+
+    </div> <!-- Afslutter hero-tekstområdet. -->
+    
+  </div>
+  <!-- Afslutter hero-content (Teksten, der placeres ovenpå hero-billedet) -->
+
+</section>
+<!-- Afslutter class-hero (Sidens hero-sektion med stort baggrundsbillede og overskrift) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 3: KATEGORINAVIGATION -->
+
+<nav class="kategori-nav">
+<!-- Opretter en navigation, der gør det muligt at springe direkte til menuens forskellige kategorier -->
+
+  <a href="#signaturretter" class="kategori-pille">Signaturretter</a>
+  <!-- Springer ned til sektionen med caféens signaturretter -->
+
+  <a href="#klassikere" class="kategori-pille">Klassikere</a>
+  <!-- Springer ned til sektionen med caféens klassiske retter -->
+
+  <a href="#soedt-og-bagvaerk" class="kategori-pille">Sødt og bagværk</a>
+  <!-- Springer ned til sektionen med caféens søde retter og bagværk -->
+
+  <a href="#koreanske-specialiteter" class="kategori-pille">Koreanske specialiteter</a>
+  <!-- Springer ned til sektionen med caféens koreanske specialiteter -->
+
+  <a href="#kolde-drikke" class="kategori-pille">Kolde drikke</a>
+  <!-- Springer ned til sektionen med caféens kolde drikke -->
+
+  <a href="#allergener" class="kategori-pille">Allergener</a>
+  <!-- Springer ned til informationen om allergener og særlige hensyn  -->
+
+</nav>
+<!-- Afslutter kategori-nav (Kategorinavigationen, der gør det muligt at springe direkte til menuens forskellige kategorier -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 4: SIGNATURRETTER MED RØG -->
+
+<section id="signaturretter" class="signatur-sektion">
+<!-- Opretter sektionen med signaturretter og giver den et ID (identifikator) til kategorinavigationen -->
+
+  <h2 class="menu-main-title">En smag af to verdener</h2>
+  <!-- Viser sektionens overordnede overskrift -->
+
+  <p class="menu-subtitle">Koreanske smage møder danske traditioner</p>
+  <!-- Uddyber idéen bag caféens madkoncept -->
+
+  <h3 class="menu-category-title">Signaturretter med røg</h3>
+  <!-- Viser overskriften for signaturretterne med røg -->
+
+  <img src="Images/stjerne-ikon.png" alt="Dekorativ stjerne" class="stjerne-ikon">
+  <!-- Indsætter et dekorativt stjerneikon under overskriften -->
+   
+  <div class="menu-cards-grid">
+    <!-- Samler signaturretterne i et grid-layout (grid-layout: en struktur med usynlige vandrette og lodrette linjer, der deler en side eller skærm op i rækker og kolonner) -->
+
+
+
+
+
+    <!-- Ret 1: KOREAN CHICKEN & WAFFLE  -->
+
+    <article class="menu-card">
+    <!-- Opretter et selvstændigt menukort til den første ret -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/vaffel-kopi.png" alt="Korean Chicken & Waffle med gochujang-honning">
+        <!-- Viser billedet af retten og beskriver det for skærmlæsere -->
+
+      </div>
+      <!-- Afslutter card-image (Samler billedet i en container) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris (indholdet i menukortet) -->
+       
+        <div>
+        <!-- Grupperer rettens titel og beskrivelse -->
+
+          <h4 class="card-title">Korean Chicken &amp; Waffle</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc">Dansk kærnemælksvaffel med koreansk sprød kylling, gochujang-honning og friske urter. Serveres med en let røget aroma.</p>
+          <!-- Beskriver rettens ingredienser & særlige servering -->
+
+        </div>
+        <!-- Afslutter <div> (Gruppering af rettens titel og beskrivelse) -->
+
+        <span class="card-price">65 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (Menukortet til den første ret) -->
+
+
+
+
+
+    <!-- Ret 2: SMOKED BULGOGI SMØRREBRØD -->
+
+    <article class="menu-card">
+    <!-- Opretter et selvstændigt menukort til den anden ret -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img 
+          src="Images/Menu images/smurrebrod-kopi.png" alt="Smoked bulgogi smørrebrød under glasklokke">
+          <!-- Viser billedet af smørrebrødet -->
+
+      </div>
+      <!-- Afslutter card-image (billedet i en container) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris (indholdet i menukortet)-->
+
+        <div>
+        <!-- Grupperer rettens titel og beskrivelse --> 
+
+          <h4 class="card-title">Smoked bulgogi smørrebrød</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc"> Dansk rugbrød med koreansk marineret oksekød, syltede agurker, sesam og gochujang-mayo. Serveres under en glasklokke med æbletræsrøg.</p>
+          <!-- Beskriver rettens ingredisener og særlige servering -->
+
+        </div>
+        <!-- Afslutter <div> (Gruppering af rettens titel og beskrivelse) -->
+
+        <span class="card-price">65 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (Menukortet til den anden ret) -->
+
+
+
+
+
+    <!-- Ret 3: LAKS A LA KOREA-->
+
+    <article class="menu-card">
+    <!-- Opretter et selvstændigt menukort til den tredje ret -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/laksemadder-kopi.png" alt="Nordic Korean Salmon på dansk rugbrød">
+        <!-- Viser billedte af lakseretten -->
+
+      </div>
+      <!-- Afslutter card-image (Billedet i containeren) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris -->
+
+        <div>
+        <!-- Grupperer rettens titel og beskrivelse. -->
+
+          <h4 class="card-title">Laks á la Korea</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc">Dansk rugbrød med røget laks, koreansk kimchi, hytteost, forårsløg, æg og sesam. Serveres med en nordisk bøgetræs aroma.</p>
+          <!-- Beskriver rettens ingredienser og særlige servering -->
+
+        </div>
+        <!-- Afslutter <div> (Gruppering af rettens titel og beskrivelse) -->
+
+        <span class="card-price">65 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (Menukortet til den anden ret) -->
+
+  </div>
+  <!-- Afslutter menu-cards-grid (Det der amler signaturretterne i et grid-layout (grid-layout: en struktur med usynlige vandrette og lodrette linjer, der deler en side eller skærm op i rækker og kolonner) --> 
+
+</section>
+<!-- Afslutter signatur-sektion (Opretter sektionen med signaturretter og giver den et ID (identifikator) til kategorinavigationen) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 5: KLASSIKERE -->
+
+<section id="klassikere" class="klassikere-sektion">
+<!-- Opretter sektionen med caféens klassiske retter -->
+
+  <h3 class="menu-category-title">Klassisk koreansk med et dansk twist</h3>
+  <!-- Viser overskriften for de klassiske retter -->
+
+  <img src="Images/stjerne-ikon.png" alt="Dekorativ stjerne" class="stjerne-ikon">
+  <!-- Indsætter et stjerneikon under overskriften -->
+
+  <div class="menu-cards-grid">
+   <!-- Samler de klassiske retter i et grid-layout (grid-layout: en struktur med usynlige vandrette og lodrette linjer, der deler en side eller skærm op i rækker og kolonner) -->
+
+
+
+
+
+    <!-- Ret 1: KIMCHI CHEESE TOAST -->
+
+    <article class="menu-card">
+    <!-- Opretter et selvstændigt menukort til den første ret -->
+
+      <div class="card-image">
+        <!-- Samler rettens billede i en container -->
+
+        <img src="Images/Menu images/kimchitoast.png" alt="Kimchi Cheese Toast">
+        <!-- Viser billedet af Kimchi Cheese Toast -->
+
+      </div>
+      <!-- Afslutter card-image (Samler billedet i en container) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris (indholdet i menukortet) -->
+        
+        <h4 class="card-title">Kimchi Cheese Toast</h4>
+        <!-- Viser rettens navn -->
+
+        <p class="card-desc">Sprødt surdejsbrød med kimchi og smeltet ost.</p>
+        <!-- Beskriver rettens indhold -->
+
+        <p class="card-price">45 ,-</p>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (Menukortet til den første ret) -->
+
+
+
+
+
+    <!-- Ret 2: KOREAN EGG TOAST -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Korean Egg Toast -->
+
+      <div class="card-image">
+        <!-- Samler rettens billede i en container -->
+
+        <img src="Images/Menu images/aggetoast.png" alt="Korean Egg Toast i SORI æske">
+        <!-- Viser billedet af Korean Egg Toast -->
+
+      </div>
+      <!-- Afslutter card-image (Samler billedet i en container) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris (indholdet i menukortet) -->
+
+        <h4 class="card-title">Korean Egg Toast </h4>
+        <!-- Viser rettens navn -->
+
+        <p class="card-desc">Inspireret af dansk morgenmad med rugbrød, æg, bacon og ost, men serveret som en koreansk toast.</p>
+        <!-- Beskriver rettens indhold -->
+
+        <p class="card-price">55 ,-</p>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menucard (Menukortet til den anden ret) -->
+
+
+
+
+
+    <!-- Ret 3: BULGOGI SMØRREBRØD -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Bulgogi Smørrebrød -->
+
+      <div class="card-image">
+        <!-- Samler rettens billede i en container -->
+
+        <img src="Images/Menu images/bulgogi.png" alt="Bulgogi Smørrebrød">
+        <!-- Voser billedet af Bulgogi Smørrebrød -->
+
+      </div>
+      <!-- Afslutter card-image (Samler billedet i en container) -->
+
+
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris (indholdet i menukortet) -->
+
+        <h4 class="card-title">Bulgogi Smørrebrød</h4>
+        <!-- Viser rettens navn -->
+
+        <p class="card-desc">Rugbrød med marineret oksekød, syltede grøntsager og sesam.</p>
+        <!-- Beskriver rettens indhold -->
+
+        <p class="card-price">55 ,-</p>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (Menukortet til den tredje ret) -->
+
+  </div>
+  <!-- menu-cards-grid (Samler de klassiske retter i et grid-layout) -->
+
+
+
+
+
+  <!-- Tilvalgsboks -->
+
+  <div class="tilvalg-boks">
+    <!-- Opretter en separat boks med ekstra tilvalg til retterne -->
+
+    <h4 class="tilvalg-titel">Tilvalg til klassikerne</h4>
+    <!-- Viser overskriften for tilvalgene -->
+
+
+
+    <div class="tilvalg-item">
+        <!-- Samler navnet og prisen på det første tilvalg -->
+
+      <p class="tilvalg-navn">Sprøde pommes frites med gochujang-mayo</p>
+      <!-- Viser navnet på tilvalget -->
+
+      <p class="tilvalg-pris">35 ,-</p>
+      <!-- Viser prisen på tilvalget -->
+
+    </div>
+    <!-- Afslutter tilvalg-item (det første tilvalg) -->
+
+
+
+    <div class="tilvalg-item">
+    <!-- Samler navnet og prisen på det andet tilvalg -->
+
+      <p class="tilvalg-navn">Kimchi-slaw</p>
+      <!-- Viser navnet på tilvalget -->
+
+      <p class="tilvalg-pris">25 ,-</p>
+      <!-- Viser prisen på tilvalget -->
+
+    </div>
+    <!-- Afslutter tilvalg-item (det andet tilvalg) -->
+
+  </div>
+  <!-- Afslutter tilvalg-boks (en separat boks med ekstra tilvalg til retterne) -->
+
+</section>
+<!-- Afslutter klassikere-sektion (sektionen med caféens klassiske retter) -->
+
+<!-- #endregion -->
+
+
+
+
+<!-- #region SEKTION 6: SØDT OG BAGVÆRK -->
+
+<section id="soedt-og-bagvaerk" class="klassikere-sektion">
+    <!-- Opretter sektionen med søde retter og bagværk -->
+
+  <h3 class="menu-category-title">Sødt og bagværk</h3>
+  <!-- Viser overskriften for kategorien -->
+
+
+  <img src="Images/stjerne-ikon.png" alt="Dekorativ stjerne" class="stjerne-ikon">
+  <!-- Indsætter et stjerneikon under overskriften -->
+
+  <div class="menu-cards-grid">
+    <!-- Samler de søde retter i et grid-layout -->
+
+
+
+
+
+    <!-- Ret 1: STRAWBERRY MILK CAKE -->
+
+    <article class="menu-card">
+        <!-- Opretter et menukort til Strawberry Milk Cake -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/jordbarkage.png" alt="Strawberry Milk Cake">
+        <!-- Viser billedet af kagen -->
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer rettens titel og beskrivelse -->
+
+          <h4 class="card-title">Strawberry Milk Cake</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc">Blød lagkage med friske jordbær og let mælkecreme.</p>
+          <!-- Beskriver kagens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer rettens titel og beskrivelse) -->
+
+        <span class="card-price">50 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+    </article>
+    <!-- Afslutter menu-card (Afslutter det første menukort) -->
+
+
+
+
+
+    <!-- Ret 2: MATCHA CROSSAINT -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Mactha Crossaint -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+         
+        <img src="Images/Menu images/matchacrossaint.png" alt="Matcha Croissant">
+        <!-- Viser billedet af crossainten -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer rettens titel og beskrivelse -->
+
+          <h4 class="card-title">Matcha Croissant</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc">Sprød croissant med cremet matchafyld.</p>
+          <!-- Beskriver crossaintens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer rettens titel og beskrivelse)  -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris (Indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det andet menukort) -->
+
+
+
+
+
+    <!-- Ret 3 -->
+
+    <article class="menu-card">
+        <!-- Opretter et menukort til Apple Cinnamon Hotteok -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/hotteok.png" alt="Apple Cinnamon Hotteok">
+        <!-- Viser billedet af den koreanske pandekage -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler rettens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer rettens titel og beskrivelse -->
+
+          <h4 class="card-title">Apple Cinnamon Hotteok</h4>
+          <!-- Viser rettens navn -->
+
+          <p class="card-desc">Koreansk pandekage med æble, kanel og smør.</p>
+          <!-- Beskriver rettens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer rettens titel og beskrivelse) -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser rettens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn beskrivelse og pris (indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det tredje menukort) -->
+
+  </div>
+  <!-- Afslutter menu-cards-grid (grid-layoutet med de søde retter) -->
+
+</section>
+<!-- Afslutter klassikere-sektion (Afslutter sektionen med sødt og bagværk) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 7: KOREANSKE SPECIALITETER -->
+
+<section id="koreanske-specialiteter" class="klassikere-sektion">
+<!-- Opretter sektionen med koreanske specialiteter -->
+
+  <h3 class="menu-category-title">Koreanske specialiteter</h3>
+  <!-- Viser overskriften for de koreanske specialiteter -->
+
+  <img src="Images/stjerne-ikon.png" alt="Dekorativ stjerne" class="stjerne-ikon">
+  <!-- Indsætter et stjerneikon under overskriften -->
+
+  <div class="menu-cards-grid grid-4">
+    <!-- Samler de fire drikkekort i et grid-layout med fire kolonner -->
+    
+
+
+
+
+    <!-- DRIK 1:BLACK SESAME LATTE -->
+
+    <article class="menu-card">
+        <!-- Opretter et menukort til Black Sesame Latte -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/sesamelatte.png" alt="Black Sesame Latte">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer drikkens titel og beskrivelse -->
+
+          <h4 class="card-title">Black Sesame Latte</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Cremet latte med ristet sort sesam.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser drikkens pris -->
+   
+      </div>
+      <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+    </article>
+    <!-- Afslutter menu-card (Afslutter det første drikkekort) -->
+
+
+
+
+
+    <!-- Drik 2 -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Vanilla Ice Latte -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/icelatte.png" alt="Vanilla Ice Latte">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer drikkens titel og beskrivelse -->
+
+          <h4 class="card-title">Vanilla Ice Latte</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Espresso med mælk, mild vanilje og kastanjepuré. </p>
+          <!-- Beskriver drikkens indhold -->
+           
+        </div>
+        <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser drikkens pris -->
+       
+      </div>
+      <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det andet drikkekort) -->
+
+
+
+
+
+    <!-- DRIK 3: DALGONA COFFEE -->
+
+    <article class="menu-card">
+        <!-- Opretter et menukort til Dalgona kaffe -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/dagona.png" alt="Dalgona Coffee">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+        <!-- Grupperer drikkens titel og beskrivelse -->
+
+          <h4 class="card-title">Dalgona Coffee</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Kold kaffe med luftig, pisket kaffeskum.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser drikkens pris -->
+         
+      </div>
+      <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det tredje drikkekort) -->
+
+
+
+
+
+    <!-- Drik 4 -->
+
+    <article class="menu-card">
+        <!-- Opretter et menukort til Strawberry Matcha Latte -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/pinkmatcha.png" alt="Strawberry Matcha">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+       <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+         <!-- Grupperer drikkens titel og beskrivelse -->
+
+          <h4 class="card-title">Strawberry Matcha</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Matcha med mælk og sød jordbærpuré.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+         
+        <span class="card-price">45 ,-</span>
+        <!-- Viser drikkens pris -->
+         
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det fjerde drikkekort) -->
+
+  </div>
+  <!-- Afslutter menu-cards-grid grid-4 (afslutter grid-layoutet med de fire drikke) -->
+
+
+
+
+
+  <!-- INFORBOKS OM KLASSISK KAFFE OG MÆLKEALTERNATIVER -->
+
+  <div class="tilvalg-boks">
+    <!-- Opretter en infoboks med yderligere information om drikkevarer -->
+
+    <h4 class="tilvalg-titel">Klassisk kaffe og mælkealternativer</h4>
+    <!-- Viser overskriften for informationen -->
+    
+    <p class="tilvalg-navn">
+    <!-- Opretter et tekstafsnit med information om klassiske kaffetyper. -->
+
+      Foretrækker du en klassisk espresso, Americano, Cappucino eller Café Latte, brygger vi den naturligvis også i baren
+      <!-- Viser informationen om de klassiske kaffemuligheder -->
+      
+    </p>
+    <!-- Afslutter tilvalg-navn (afslutter tekstafsnittet) -->
+
+    <img src="Images/stjerne-ikon-2.png" alt="Dekorativ stjerne" class="stjerne-ikon-lille">
+    <!-- Indsættelse af stjerneikon -->
+
+    <p class="tilvalg-navn">Alle drikke fås med almindelig mælk eller havremælk</p>
+    <!-- Oplyser kunden om valget mellem almindelig mælk og havremælk --> 
+
+  </div>
+  <!-- Afslutter tilvalg-infoboks (opretter en infoboks med yderligere information om drikkevarer) -->
+
+</section>
+<!-- Afslutter klassikere-sektion (afslutter sektionen med koreanske specialiteter) -->
+
+<!-- #endregion -->
+
+
+
+
+<!-- #region SEKTION:8 KOLDE DRIKKE -->
+
+<section id="kolde-drikke" class="klassikere-sektion">
+<!-- Opretter sektionen med caféens kodle drikke -->
+
+  <h3 class="menu-category-title">Kolde drikke</h3>
+  <!-- Viser overskriften for kategorien -->
+
+  <img src="Images/stjerne-ikon.png" alt="Dekorativ stjerne" class="stjerne-ikon">
+  <!-- Indsætter et stjerneikon under overskriften -->
+
+  <div class="menu-cards-grid">
+    <!-- Samler de kolde drikke i et grid-layout -->
+    
+
+
+
+
+    <!-- DRIK 1: YUJA ADE -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Yuja Ade -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/yujaade.png" alt="Yuja Ade">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+            <!-- Grupperer drikkens navn, beskrivelse og pris -->
+
+          <h4 class="card-title">Yuja Ade</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Koreansk citrusdrik med danskvand og et strejf af hyldeblomst.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+        <span class="card-price">40 ,-</span>
+        <!-- Viser drikkens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det første drikkekort) -->
+
+
+
+
+
+    <!-- DRIK 2: KOREAM STRAWBERRY MILK -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Korean Strawberry Milk -->
+
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/strawberrymilk.png" alt="Korean Strawberry Milk">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris --> 
+
+        <div>
+        <!-- Grupperer drikkens navn, beskrivelse og pris -->
+
+          <h4 class="card-title">Korean Strawberry Milk</h4>
+          <!-- Viser drikkens navn -->
+
+          <p class="card-desc">Kold mælk med sød jordbærpuré.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+        <span class="card-price">45 ,-</span>
+        <!-- Viser drikkens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det andet drikkekort) -->
+
+
+
+
+
+    <!-- DRIK 3: MATCHA LEMONADE -->
+
+    <article class="menu-card">
+    <!-- Opretter et menukort til Matcha Lemonade -->
+    
+      <div class="card-image">
+        <!-- Samler billedet i en container -->
+
+        <img src="Images/Menu images/matchalemonade.png" alt="Matcha Lemonade">
+        <!-- Viser billedet af drikken -->
+
+      </div>
+      <!-- Afslutter card-image (samler billedet i en container) -->
+
+      <div class="card-content">
+        <!-- Samler drikkens navn, beskrivelse og pris -->
+
+        <div>
+       <!-- Grupperer drikkens navn, beskrivelse og pris -->
+
+          <h4 class="card-title">Matcha Lemonade</h4>
+          <!-- Viser drikkens navn -->
+           
+          <p class="card-desc">Frisk lemonade med matcha og citron.</p>
+          <!-- Beskriver drikkens indhold -->
+
+        </div>
+        <!-- Afslutter <div> (grupperer drikkens titel og beskrivelse) -->
+
+        <span class="card-price">40 ,-</span>
+        <!-- Viser drikkens pris -->
+
+      </div>
+      <!-- Afslutter card-content (rettens navn, beskrivelse og pris ((indholdet i menukortet)) -->
+
+    </article>
+    <!-- Afslutter menu-card (afslutter det tredje drikkekort) -->
+
+  </div>
+  <!-- Afslutter menu-cards-grid (afslutter grid-layoutet med de kolde drikke) -->
+
+</section>
+<!-- Afslutter klassikere-sektion (sektionen med de kolde drikke) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 9: ALLERGENER OG SÆRLIGE HENSYN -->
+
+<section id="allergener" class="allergener-sektion">
+<!-- Opretter en separat sektion med information om allergener og kostbehov. -->
+
+  <div class="allergener-indhold">
+    <!-- Samler tekst og stjerneikon-element i sektionen -->
+
+    <h3 class="allergener-titel">Allergener og særlige hensyn</h3>
+    <!-- Viser overskriften for allergeninformationen -->
+    
+    <p class="allergener-tekst">Vi ønsker, at alle kan få en god oplevelse ved SORI Café.
+    <!-- Opretter et tekstafsnit med praktisk information om allergier og kostbehov. -->
+
+    </p>
+    <!-- Afslutter allergener-tekst (det første tekstafsnit) -->
+    
+    <p class="allergener-tekst">
+      Har du allergi eller særlige kostbehov, er du velkommen til at spørge vores personale når du besøger caféen - vi hjælper gerne med at finde de rette valg på menuen.
+      <!-- Opretter et tekstafsnit med praktisk information om allergier og kostbehov. -->
+   
+    </p>
+    <!-- Afslutter allergener-tekst (det andet tekstafsnit) -->
+
+    <img src="Images/stjerne-ikon-2.png" alt="Dekorativ stjerne" class="stjerne-ikon-lille">
+    <!-- Indsætter stjerneikon i bunden af sektionen -->
+
+  </div>
+  <!-- Afslutter  allergener-indhold (samler tekst og stjerneikon-element i sektionen) -->
+
+</section>
+<!-- Afslutter allergener-sektion (sektionen med information om allergener og kostbehov) -->
+
+</main>
+<!-- Afslutter <main> (sidens primære indhold) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 10: SCROLL TO TOP -->
+
+    <div class="scroll-top-bar">
+    <!-- Container til knappen, der fører brugeren tilbage til toppen -->
+    
+        <a href="#top" class="scroll-top-btn" aria-label="Scroll til toppen">
+         <!-- Linker til elementet med id="top" øverst på siden -->
+
+   
+            <img src="Images/scrollknappen.png" alt="Tilbage til toppen">
+             <!-- Viser det grafiske ikon til scroll-to-top-knappen -->
+
+        </a>
+        <!-- Afslutter scroll-top-btn -->
+        
+    </div>
+    <!-- Afslutter scroll-top-bar -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 11: FOOTER -->
+
+    <footer class="site-footer">
+    <!-- FOOTER indeholder sidens afsluttende informationer og kontaktoplysninger -->
+
+        <div class="footer-container">
+         <!-- Samler footerens indhold i én container -->
+
+
+    <footer class="site-footer">
+    <!-- FOOTER indeholder sidens afsluttende informationer og kontaktoplysninger -->
+
+        <div class="footer-container">
+         <!-- Samler footerens indhold i én container -->
+            
+
+
+
+
+         <!-- FOOTERENS ØVERSTE DEL -->
+
+            <div class="footer-top">
+             <!-- Indeholder logo og copyright-information -->
+
+                <a href="index.html" class="footer-logo">
+                 <!-- Gør footer-logoet klikbart og linker til forsiden -->
+
+                    <img src="Images/sori-logo.png" alt="SORI Logo">
+                    <!-- Viser SORI-logoet i footeren -->
+
+                </a>
+                <!-- Afslutter logoets link -->
+
+                <p class="footer-copyright">© 2026 SORI. All rights reserved.</p>
+                <!-- Viser copyright-information -->
+
+            </div>
+            <!-- Afslutter footer-top -->
+            
+
+
+
+
+            <!-- FOOTERENS NEDERSTE DEL + SKILLELINJE -->
+
+            <hr class="footer-divider">
+            <!-- Indsætter en vandret skillelinje mellem footerens indhold -->
+
+    
+
+            <!-- FOOTER INFO  -->
+
+            <div class="footer-info">
+             <!-- Samler adresse, åbningstider, kontakt og arrangementer -->
+
+
+
+            <!-- ADRESSE -->
+                
+                <div class="footer-block">
+                 <!-- Container til caféens adresse -->
+                
+
+                    <h4 class="footer-heading">Find os:</h4>
+                    <!-- Overskrift til adresseoplysninger -->
+
+                    <p>SORI café, Gothersgade 1, 1123 København K</p>
+                    <!-- Viser caféens adresse -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens adressen) --> 
+                
+                
+
+                <!-- ÅBNINGSTIDER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens åbningstider -->
+
+                    <h4 class="footer-heading">Åbningstider:</h4>
+                    <!-- Overskrift til åbningstider -->
+
+                    <p>Lørdag - Søndag: 09.00 - 18.30</p>
+                    <!-- Viser weekendens åbningstider -->
+
+
+                    <p>Mandag - Fredag: 08.00 - 17.00</p>
+                    <!-- Viser hverdagens åbningstider -->
+
+                </div>
+                <!-- Afsllutter footer-block (caféens åbningstider) -->
+                 
+
+                
+                <!-- KONTAKTOPLYSNINGER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens kontaktoplysninger -->
+
+                    <h4 class="footer-heading">Har du spørgsmål?</h4>
+                    <!-- Overskrift til kontaktoplysninger -->
+
+                    <p>Tlf: <a href="tel:+4512345678">+45 12 34 56 78</a></p>
+                    <!-- Opretter et telefonlink, så brugeren kan ringe direkte -->
+
+                    <p>E-mail: <a href="mail:info@soricafe.dk">info@soricafe.dk</a></p>
+                    <!-- Opretter et mailto-link, så brugeren kan sende en e-mail -->
+
+                    <p>Instagram: <a href="https://instagram.com" target="_blank">soricafe</a></p>
+                    <!-- Linker til Instagram og åbner linket i en ny fane -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens kontaktoplysninger) -->
+
+
+
+                <!-- ARRANGEMENTER OG EVENTS -->
+
+                <div class="footer-block footer-events">
+                <!-- Container til information om private arrangementer -->
+
+                    <h4 class="footer-heading">Arrangementer &amp; Events</h4>
+                    <!-- Overskrift til arrangementer og events -->
+
+                    <p>
+                    <!-- Beskrivende tekst om private arrangementer og events -->
+                        Vi åbner gerne dørene uden for normal åbningstid eller private events med skræddersyet koreansk-nordisk servering.
+                    
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+
+                    <p class="footer-note">(Ring til os og hør nærmere.)</p>
+                    <!-- Viser en afsluttende kontaktopfordring -->
+
+                </div>
+                <!-- Afslutter footer-events (information om caféens private arrangementer/events) -->
+
+            </div>
+            <!-- Afslutter footer-info (adresse, åbningstider, kontakt og arrangementer) -->
+        
+        </div>
+        <!-- Afslutter footer-container (Det der samler footerens indhold i én container) -->
+
+    </footer>
+    <!-- Afslutter site-footer (sidens afsluttende informationer og kontaktoplysninger) -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+</body>
+<!-- Afslutter sidens synlige indhold -->
+
+</html>
+<!-- Afslutter hele HTML-dokumentet -->

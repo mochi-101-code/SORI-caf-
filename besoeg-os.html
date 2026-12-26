@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<!-- Fortæller browseren af koden er skrevet i HTML. Dette sikrer at browserne fortolker koden korrekt. -->
+
+<html lang="da">
+<!-- Fortæller browseren og søgemaksinerne, at hjemmeisdens primære sprog er dansk.  -->
+
+<head>
+<!-- Starter dokumentets head-sektion, hvor man placerer metadata og information om hjemmesiden, som ikke vsies direkte på slee siden. -->
+
+    <meta charset="UTF-8">
+    <!-- Angiver tegnkodningen UTF-8, så danske bogstaver som "æ, ø og å", samt specialtegn vises korrekt. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gør hjemmesiden responsiv, ved at tilpasse visningen til skærmens bredde. -->
+    <!-- initial-scale=1.0 sikrer, at siden starter med normal zoom. -->
+
+    <title>SORI CAFÉ - Beøsg Os</title>
+     <!-- Angiver sidens titel, som vises i browserens faneblad. -->
+    <!-- Titlen hjælper også søgemaskiner med at forstå sidens indhold. -->
+
+    <link rel="stylesheet" href="style.css">
+     <!-- Forbinder HTML-dokumentet med det eksterne CSS-stylesheet, hvor hjemmesidens visuelle design er defineret. -->
+    <!-- Det gør det muligt at adskille struktur og indhold fra styling og layout. -->
+
+</head>
+<!-- Lukker head-sektionen og markerer afslutningen på dokumentets metadata og øvrige indstillinger. -->
+
+<body>
+ <!-- Starter body-sektionen, hvor alt det synlige indhold på hjemmesiden placeres, eksempelvis navigation, billeder, tekst, knapper og sektioner. -->
+
+    
+
+
+
+<!-- #region SEKTION 1: HEADER OG NAVIGATION -->
+
+<header>
+<!-- Indeholder sidens øverste område med logo og navigation -->
+
+  <div class="navbar">
+    <!-- Samler logo, navigation og mobilmenu i én navigationsbar -->
+
+    <a href="index.html" class="logo"> 
+    <!-- Gør logoet klikbart og linker tilbage til forsiden -->
+
+      <img src="Images/logo.png" alt="SORI Logo">
+      <!-- Viser SORI-logoet og beskriver billedet for skærmlæsere -->
+
+    </a>
+    <!-- Afslutter logo (Det klikbare logo, der fører linket tilbage til forsiden -->
+
+
+
+
+
+    <!-- 1. COMPUTERMENU -->
+
+    <nav class="nav-links">
+    <!-- Indeholder navigationen, som vises på større skærme (desktop) -->
+
+      <a href="index.html">Forside</a> 
+      <!-- Linker til hjemmesidens forside -->
+
+      <a href="menu.html">Menu</a>
+      <!-- Linker til menusiden og markerer den som den aktive side -->
+
+      <a href="besoeg-os.html" class="active">Besøg os</a>
+      <!-- Linker til siden med information om caféens placering og besøg -->
+
+    </nav>
+    <!-- Afslutter nav-links (navigationen som vises på større skærme (desktop)) -->
+
+
+
+
+    <!-- CHECKBOX TIL MOBILMENUEN -->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <!-- Bruges til at åbne og lukke mobilmenuen ved hjælp af CSS -->
+
+    <label for="menu-toggle" class="burger-btn" aria-label="Åbn menu">☰</label>
+    <!-- Fungerer som klikbar knap til at åbne mobilmenuen -->
+
+    <div class="mobile-menu-overlay">
+    <!-- Opretter det område, som vises, når mobilmenuen åbnes -->
+
+      <label for="menu-toggle" class="close-btn" aria-label="Luk menu">✕</label>
+      <!-- Fungerer som luk-knap til mobilmenuen -->
+
+
+
+
+       <!-- NAVIGATION INDE I MOBILMENUEN -->
+
+        <nav class="mobile-nav-list">
+        <!-- Indeholder navigationens links på mobilversionen. -->
+        
+
+
+
+        <a href="index.html" class="mobile-nav-item">
+        <!-- Linker til forsiden i mobilmenuen -->
+
+          <span>Forside</span>
+          <!-- Viser teksten "Forside" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til forsiden i mobilmenuen) -->
+
+
+
+
+        <a href="menu.html" class="mobile-nav-item">
+        <!-- Linker til menusiden i mobilmenuen -->
+
+          <span>Menu</span>
+          <!-- Viser teksten "Menu" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til menusiden i mobilmenuen) -->
+
+
+
+
+        <a href="besoeg-os.html" class="mobile-nav-item">
+        <!-- Linker til besøg os-siden i mobilmenuen -->
+
+          <span>Besøg os</span>
+          <!-- Viser teksten "Beøsg os" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linker til besøg os-siden i mobilmenuen) -->
+
+      </nav>
+      <!-- Afslutter mobile-nav-list (Navigationens links på mobilversionen) -->
+
+    </div>
+    <!-- Afslutter mobile-meni-overlay (Det område, som vises, når mobilmenuen åbnes) -->
+
+  </div>
+  <!-- Afslutter navbar (Navigationsbaren) -->
+
+</header>
+<!-- Afslutter header (Indeholder sidens øverste område med logo og navigation) -->
+
+<!-- "#endregion" -->
+
+
+
+
+
+<!-- #region SEKTION 2: HERO-SEKTION -->
+    
+<main> 
+<!-- Samler alt det primære indhold på Besøg os-siden. -->
+
+<section class="hero">
+<!-- Opretter sidens hero-sektion med stort baggrundsbillede og overskrift -->
+
+  <img src="Images/herobesoegos.png" alt="Grøn bølget baggrund" class="Hero-menu">
+  <!-- Viser hero-billedet, som skaber sidens visuelle førstehåndsindtryk -->
+
+  <div class="hero-content">
+    <!-- Samler teksten, der placeres ovenpå hero-billedet -->
+
+    <h1 class="hero-title-light">Besøg SORI café</h1>
+    <!-- Viser sidens primære overskrift -->
+
+    <p class="hero-subtitle-light">
+    <!-- Opretter en undertitel under hovedoverskriften -->
+
+    Et roligt pusterum i hjertet af byen, hvor nordisk enkelhed møder koreansk varme.</p>
+    <!-- Beskriver caféens atmosfære og koncept -->
+
+  </div>
+  <!-- Afslutter hero-content (teksten, der placeres oven på hero-billedet) -->
+
+</section>
+<!-- Afslutter hero (opretter sidens heri-sektion med stort baggrundsbillede og overskrift) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 3: CAFEGALLERI -->
+
+
+
+
+<section class="cafe-gallery-section">
+<!-- Opretter en sektion med billeder af caféens indretning. -->
+
+  <div class="gallery-container">
+    <!-- Samler overskrift, beskrivelse og billeder i én container. -->
+
+    <div class="gallery-header">
+    <!-- Samler introduktionsteksten til billedgalleriet. -->
+
+      <p class="gallery-subtitle">오아시스 · Oasen</p>
+      <!-- Viser den koreanske tekst for "Oasen" efterfulgt af den danske oversættelse -->
+
+      <h2>Et sanseligt møde mellem to kulturer</h2>
+      <!-- Viser overskriften for caféen billedegalleri -->
+    
+      <p class="gallery-description">
+        <!-- Opretter en beskrivelse af caféens indretning og atmæsfære -->
+
+        Træd indenfor i vores rolige oase på Gothersgade – en sanselig caféoplevelse, hvor koreansk varme og nordisk ro smelter sammen.
+        <!-- Beskriver caféens univers og inviterer brugeren indenfor -->
+
+      </p>
+      <!-- Afslutter gallery-description (beskrivelse af caféens indretning og atmosfære) -->
+
+    </div>
+    <!-- Afslutter gallery-container (Opretter sektion af caféens indretning) -->
+
+
+
+
+
+    
+    <div class="gallery-grid">
+    <!-- Samler cafébillederne i en grid-layout -->
+
+      <div class="gallery-item">
+        <!-- Opretter den første billedecontainer -->
+
+        <img src="Images/Besoeg os images/cafe.png" alt="Indretning og rolig atmosfære inde i SORI Café" loading="lazy">
+        <!-- Viser det første billede af caféens indretning -->
+
+      </div>
+      <!-- Afslutter gallery-grid (den første billedcontainer)-->
+
+      <div class="gallery-item">
+        <!-- Opretter den anden billede container-->
+
+        <img src="Images/Besoeg os images/cafeen.png" alt="Detaljer og siddepladser inde i SORI Café" loading="lazy">
+        <!-- Viser det andet billed af caféens indretning -->
+
+      </div>
+      <!-- Afslutter gallery-item (den anden billedcontainer) -->
+
+    </div>
+    <!-- Afslutter gallery-grid (samler cafébillederne i en grid-layout) -->
+
+  </div>
+  <!-- Afslutter gallery-container (Opretter sektion af caféens indretning) -->
+
+</section>
+<!-- Afslutter cafe-gallery-section -->
+
+<!-- endregion -->
+
+
+
+
+
+<!-- #region SEKTION 4: BESØG SORI - INFORMATION OG KONTAKT -->
+
+<section class="besoeg-sektion">
+<!-- Opretter sektionen med praktisk information om besøg hos SORI -->
+
+  <div class="besoeg-grid">
+    <!-- Samler venstre og højre kolonne i et grid-layout. -->
+
+
+
+    <!-- VENSTRE KOLONNE MED INFORMATION -->
+
+    <div class="besoeg-venstre">
+        <!-- Opretter venstre kolonne med adresse, åbningstider og kontaktinformation -->
+      
+
+
+      <!-- BOKS 1: FIND OS -->
+
+      <div class="info-kort">
+        <!-- Opretter et informationskort med caféens placering -->
+
+        <h3 class="info-titel">위치 · Find os</h3>
+        <!-- Viser den koreanske tekst for placering efterfulgt af den danske overskrift -->
+
+        <p class="info-tekst-fed">SORI café, Gothersgade 1, 1123 København K</p>
+        <!-- Viser caféens adresse med fremhævet tekst -->
+
+        <p class="info-tekst">Transport og parkering: Kun 13 minutters gang fra Nørreport Station.</p>
+        <!-- Informerer om transportmuligheder og afstand fra Nørreport Station. -->
+
+        <p class="info-tekst">Cykelparkering lige foran caféen.</p>
+        <!-- Informerer om mulighed for cykelparkering. -->
+       
+
+     <a href="https://www.google.com/maps/place/Gothersgade+1,+1123+K%C3%B8benhavn/@55.6814372,12.5822969,556m/data=!3m2!1e3!4b1!4m5!3m4!1s0x46525318339d294d:0x3069f262abbbb7b3!8m2!3d55.6814342!4d12.5848718?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" 
+        target="_blank" 
+    
+         rel="noopener noreferrer" 
+         class="maps-knap">
+         Åben i Google Maps
+
+    </a>
+
+      </div>
+
+
+
+
+
+
+      <!-- BOKS 2: ÅBNINSTIDER -->
+
+      <div class="info-kort">
+        <!-- Opretter et informationskort med caféens åbningstider -->
+
+        <h3 class="info-titel">영업 시간 · Åbningstider</h3>
+        <!-- Viser den koreanske tekst for åbningstider efterfulgt af den danske overskrift -->
+
+        <p class="info-tekst-fed">Mandag - Fredag: 08.00 - 17.00</p>
+        <!-- Viser åbningstiderne på hverdage -->
+
+        <p class="info-tekst-fed">Lørdag - Søndag: 09.00 - 18.30</p>
+        <!-- Viser åbningstiderne i weekenden -->
+
+        <p class="info-tekst">
+          Køkkenet lukker 30 minutter før lukketid. Vi tager desværre ikke imod bordreservationer - kig endelig bare forbi.</p>
+          <!-- Informerer om køkkenets lukketid og caféens reservationspolitik -->
+
+      </div>
+      <!-- Afslutter info-kort (informationskort med caféens åbningstider) -->
+
+
+
+
+
+      <!-- BOKS 3: HAR DU SPØRGSMÅL? 8KONTAKTINFORMATION -->
+
+      <div class="info-kort">
+        <!-- Opretter et informationskort med kontaktoplysninger -->
+
+        <h3 class="info-titel">문의하기 · Har du spørgsmål?</h3>
+        <!-- Viser den koreanske tekst for kontakt efterfulgt af den danske overskrift -->
+
+        <p class="info-tekst">    
+          Har du spørgsmål til allergener, bagværk eller noget helt tredje, er du altid velkommen til at række ud.</p>
+          <!-- Fortæller gæsterne, at de kan kontakte caféen med spørgsmål. -->
+
+        <div class="kontakt-info">
+        <!-- Samler caféens forskellige kontaktoplysninger -->
+
+          <p class="info-tekst-fed">E-mail: info@soricafe.dk</p>
+          <!-- Viser caféens e-mailadresse -->
+
+          <p class="info-tekst-fed">Telefon: +45 12 34 56 78 (besvares i åbningstiden)</p>
+          <!-- Viser caféens telefonnummer og information om telefontid. -->
+
+          <p class="info-tekst-fed">Instagram: soricafe</p>
+          <!-- Viser caféens Instagram-navn -->
+
+        </div>
+        <!-- Afslutter kontakt-info (caféens forskellige kontaktoplysninger) -->
+
+      </div>
+      <!-- Afslutter kontakt-info (informationskortet med kontaktoplysninger) -->
+
+    </div>
+    <!-- Afslutter info-kort (venstre kolonne - informationskort med kontaktoplysninger) -->
+
+
+
+
+
+    <!-- HØJRE KOLONNE MED KORT OG EVENT/ARRANGEMENTER -->
+
+    <div class="besoeg-hoejre">
+    <!-- Opretter højre kolonne med kort og information om arrangementer. -->
+
+
+
+    <!-- Billede af kort (klikbart link til Google Maps) -->
+    <div class="kort-ramme">
+    <!-- Opretter en container omkring kortbilledet -->
+
+  <a href="https://www.google.com/maps/place/Gothersgade+1,+1123+K%C3%B8benhavn/@55.6814372,12.5822969,556m/data=!3m2!1e3!4b1!4m5!3m4!1s0x46525318339d294d:0x3069f262abbbb7b3!8m2!3d55.6814342!4d12.5848718?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+    <!-- Gør kortbilledet klikbart og åbner Google Maps i en ny fane. -->
+
+    <img src="Images/Besoeg os images/kort.png" alt="Kort over SORI café på Gothersgade 1">
+    <!-- Viser et kort, der hjælper brugeren med at finde caféens placering. -->
+
+  </a>
+  <!-- Afslutter det klikbare kort-link -->
+
+</div>
+<!-- Afslutter besoeg-hoejre (kortets container) -->
+
+
+
+
+
+<!-- Boks 4: Arrangementer og events -->
+
+        <div class="info-kort event-kort"> 
+        <!-- Opretter et informationskort om arrangementer og private events. -->
+
+            <div class="event-tekst-lag"> 
+            <!-- Samler tekstindholdet i eventkortet. -->
+
+                <h3 class="info-titel">준비 및 이벤트 · Arrangementer &amp; Events</h3> 
+                <!-- Viser overskriften for caféens arrangementer og events. -->
+
+                <p class="info-undertitel">Skal du holde et arrangement?</p> 
+                <!-- Viser en undertitel, der henvender sig direkte til brugeren. -->
+
+                <p class="info-tekst">Vi åbner gerne dørene uden for normal åbningstid til mindre selskaber eller private events med skræddersyet koreansk-nordisk servering.</p> 
+                <!-- Beskriver mulighederne for at afholde private arrangementer hos SORI. -->
+
+                <p class="info-tekst-fed">Ring på tlf. ved eventuel udlejning</p> 
+                <!-- Opfordrer brugeren til at ringe ved interesse for udlejning. -->
+
+            </div> 
+            <!-- Afslutter event-tekst-lag (tekstlaget i eventkortet) -->
+
+            <img src="Images/bjerg.png" alt="Dekorativt bjerg" class="event-bjerg"> 
+            <!-- Indsætter et bjergbillede som en del af eventkortets visuelle udtryk -->
+
+        </div> 
+        <!-- Afslutter event-kort (et informationskort om arrangementer og private events) -->
+
+    </div> 
+    <!-- Afslutter besoeg-hoejre (højre kolonne med kort og information)  -->
+
+    </div> 
+    <!-- Afslutter beseog-grid (Afslutter det samlede grid-layout med begge kolonner) -->
+
+</section> 
+<!-- Afslutter besoeg-sektion (sektionen med besøgsinformation) -->
+
+</main> 
+<!-- Afslutter <main> (sidens primære indhold) -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 5: SCROLL TO TOP -->
+
+    <div class="scroll-top-bar">
+    <!-- Container til knappen, der fører brugeren tilbage til toppen -->
+    
+        <a href="#top" class="scroll-top-btn" aria-label="Scroll til toppen">
+         <!-- Linker til elementet med id="top" øverst på siden -->
+
+   
+            <img src="Images/scrollknappen.png" alt="Tilbage til toppen">
+             <!-- Viser det grafiske ikon til scroll-to-top-knappen -->
+
+        </a>
+        <!-- Afslutter scroll-top-btn -->
+        
+    </div>
+    <!-- Afslutter scroll-top-bar -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 6: FOOTER -->
+
+    <footer class="site-footer">
+    <!-- FOOTER indeholder sidens afsluttende informationer og kontaktoplysninger -->
+
+        <div class="footer-container">
+         <!-- Samler footerens indhold i én container -->
+
+
+    <footer class="site-footer">
+    <!-- FOOTER indeholder sidens afsluttende informationer og kontaktoplysninger -->
+
+        <div class="footer-container">
+         <!-- Samler footerens indhold i én container -->
+            
+
+
+
+
+         <!-- FOOTERENS ØVERSTE DEL -->
+
+            <div class="footer-top">
+             <!-- Indeholder logo og copyright-information -->
+
+                <a href="index.html" class="footer-logo">
+                 <!-- Gør footer-logoet klikbart og linker til forsiden -->
+
+                    <img src="Images/sori-logo.png" alt="SORI Logo">
+                    <!-- Viser SORI-logoet i footeren -->
+
+                </a>
+                <!-- Afslutter logoets link -->
+
+                <p class="footer-copyright">© 2026 SORI. All rights reserved.</p>
+                <!-- Viser copyright-information -->
+
+            </div>
+            <!-- Afslutter footer-top -->
+            
+
+
+
+
+            <!-- FOOTERENS NEDERSTE DEL + SKILLELINJE -->
+
+            <hr class="footer-divider">
+            <!-- Indsætter en vandret skillelinje mellem footerens indhold -->
+
+    
+
+            <!-- FOOTER INFO  -->
+
+            <div class="footer-info">
+             <!-- Samler adresse, åbningstider, kontakt og arrangementer -->
+
+
+
+            <!-- ADRESSE -->
+                
+                <div class="footer-block">
+                 <!-- Container til caféens adresse -->
+                
+
+                    <h4 class="footer-heading">Find os:</h4>
+                    <!-- Overskrift til adresseoplysninger -->
+
+                    <p>SORI café, Gothersgade 1, 1123 København K</p>
+                    <!-- Viser caféens adresse -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens adressen) --> 
+                
+                
+
+                <!-- ÅBNINGSTIDER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens åbningstider -->
+
+                    <h4 class="footer-heading">Åbningstider:</h4>
+                    <!-- Overskrift til åbningstider -->
+
+                    <p>Lørdag - Søndag: 09.00 - 18.30</p>
+                    <!-- Viser weekendens åbningstider -->
+
+
+                    <p>Mandag - Fredag: 08.00 - 17.00</p>
+                    <!-- Viser hverdagens åbningstider -->
+
+                </div>
+                <!-- Afsllutter footer-block (caféens åbningstider) -->
+                 
+
+                
+                <!-- KONTAKTOPLYSNINGER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens kontaktoplysninger -->
+
+                    <h4 class="footer-heading">Har du spørgsmål?</h4>
+                    <!-- Overskrift til kontaktoplysninger -->
+
+                    <p>Tlf: <a href="tel:+4512345678">+45 12 34 56 78</a></p>
+                    <!-- Opretter et telefonlink, så brugeren kan ringe direkte -->
+
+                    <p>E-mail: <a href="mail:info@soricafe.dk">info@soricafe.dk</a></p>
+                    <!-- Opretter et mailto-link, så brugeren kan sende en e-mail -->
+
+                    <p>Instagram: <a href="https://instagram.com" target="_blank">soricafe</a></p>
+                    <!-- Linker til Instagram og åbner linket i en ny fane -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens kontaktoplysninger) -->
+
+
+
+                <!-- ARRANGEMENTER OG EVENTS -->
+
+                <div class="footer-block footer-events">
+                <!-- Container til information om private arrangementer -->
+
+                    <h4 class="footer-heading">Arrangementer &amp; Events</h4>
+                    <!-- Overskrift til arrangementer og events -->
+
+                    <p>
+                    <!-- Beskrivende tekst om private arrangementer og events -->
+                        Vi åbner gerne dørene uden for normal åbningstid eller private events med skræddersyet koreansk-nordisk servering.
+                    
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+
+                    <p class="footer-note">(Ring til os og hør nærmere.)</p>
+                    <!-- Viser en afsluttende kontaktopfordring -->
+
+                </div>
+                <!-- Afslutter footer-events (information om caféens private arrangementer/events) -->
+
+            </div>
+            <!-- Afslutter footer-info (adresse, åbningstider, kontakt og arrangementer) -->
+        
+        </div>
+        <!-- Afslutter footer-container (Det der samler footerens indhold i én container) -->
+
+    </footer>
+    <!-- Afslutter site-footer (sidens afsluttende informationer og kontaktoplysninger) -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+</body>
+<!-- Afslutter sidens synlige indhold -->
+
+</html>
+<!-- Afslutter hele HTML-dokumentet -->

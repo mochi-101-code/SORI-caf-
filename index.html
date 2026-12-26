@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<!-- Fortæller browseren af koden er skrevet i HTML. Dette sikrer at browserne fortolker koden korrekt. -->
+
+<html lang="da">
+<!-- Fortæller browseren og søgemaksinerne, at hjemmeisdens primære sprog er dansk.  -->
+
+<head>
+<!-- Starter dokumentets head-sektion, hvor man placerer metadata og information om hjemmesiden, som ikke vsies direkte på slee siden. -->
+
+    <meta charset="UTF-8">
+    <!-- Angiver tegnkodningen UTF-8, så danske bogstaver som "æ, ø og å", samt specialtegn vises korrekt. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gør hjemmesiden responsiv, ved at tilpasse visningen til skærmens bredde. -->
+    <!-- initial-scale=1.0 sikrer, at siden starter med normal zoom. -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Forbinder HTML-dokumentet med det eksterne CSS-stylesheet, hvor hjemmesidens visuelle design er defineret. -->
+    <!-- Det gør det muligt at adskille struktur og indhold fra styling og layout. -->
+
+    <title>SORI CAFÉ - Forside</title>
+    <!-- Angiver sidens titel, som vises i browserens faneblad. -->
+    <!-- Titlen hjælper også søgemaskiner med at forstå sidens indhold. -->
+
+</head>
+<!-- Lukker head-sektionen og markerer afslutningen på dokumentets metadata og øvrige indstillinger. -->
+
+<body>
+    <!-- Starter body-sektionen, hvor alt det synlige indhold på hjemmesiden placeres, eksempelvis navigation, billeder, tekst, knapper og sektioner. -->
+    
+
+
+
+
+<!-- #region SEKTION 1: HEADER OG NAVIGATION -->
+ 
+ <header>
+<!-- HEADER indeholder sidens øverste område med logo og navigation -->
+
+  <div class="navbar">
+    <!-- Samler logo, navigation og mobilmenu i én container -->
+
+    <a href="index.html" class="logo"> 
+    <!-- Gør logoet klikbart og linker tilbage til forsiden -->
+
+      <img src="Images/logo.png" alt="SORI Logo">
+       <!-- Viser SORI-logoet -->
+
+    </a>
+    <!-- Afslutter logo (link) -->
+
+
+
+
+
+    <!-- COMPUTERMENU -->
+
+    <nav class="nav-links">
+    <!-- NAV indeholder navigationslinks til hjemmesidens undersider -->
+
+      <a href="index.html" class="active">Forside</a> 
+      <!-- Linker til forsiden og markerer den aktuelle side med active-klassen -->
+
+      <a href="menu.html">Menu</a>
+       <!-- Linker til menusiden -->
+
+      <a href="besoeg-os.html">Besøg os</a>
+       <!-- Linker til siden Besøg os -->
+
+    </nav>
+    <!-- Afslutter computermenuen -->
+  
+
+
+    <!-- BURGERMENU TIL MOBIL -->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <!-- 1. Opretter en checkbox, der bruges til at åbne og lukke mobilmenuen -->
+
+    <label for="menu-toggle" class="burger-btn" aria-label="Åbn menu">☰</label>
+    <!-- 2. Opretter burgermenuens ikon, som aktiverer checkboxen -->
+
+    <div class="mobile-menu-overlay">
+    <!-- 3. Mobilmenuen der åbner -->
+
+      <label for="menu-toggle" class="close-btn" aria-label="Luk menu">✕</label>
+       <!-- 4. Opretter et lukkeikon, som fjerner markeringen i checkboxen -->
+
+
+
+      <!-- NAVIGATION INDE I MOBILMENUEN -->
+
+      <nav class="mobile-nav-list">
+        <!-- Navigationen inde i mobilmenuen -->
+
+
+
+        <a href="index.html" class="mobile-nav-item">
+        <!-- Link til forsiden i mobilmenuen -->
+
+          <span>Forside</span>
+          <!-- Viser teksten "Forside" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk animationselement -->
+
+        </a>
+        <!-- Afslutter mobil-nav-items (linket til forsiden i mobilmenuen) -->
+
+
+
+        <a href="menu.html" class="mobile-nav-item">
+        <!-- Link til menusiden i mobilmenuen -->
+
+          <span>Menu</span>
+          <!-- Viser teksten "Menu" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk nevigationslement -->
+
+        </a>
+        <!-- Afslutter mobil-nav-items (linket til forsiden i mobilmenuen) -->
+
+
+
+        <a href="besoeg-os.html" class="mobile-nav-item">
+        <!-- Link til besøg os i mobilmenuen -->
+
+          <span>Besøg os</span>
+          <!-- Viser teksten "Besøg Os" -->
+
+          <span class="arrow">→</span>
+          <!-- Viser en pil som grafisk navigationselement -->
+
+
+        </a>
+        <!-- Afslutter mobile-nav-item (Linket til siden "Besøg Os") -->
+
+      </nav>
+      <!-- Afslutter mobile-nav-list (Navigationen inde i mobilmenuen) -->
+
+    </div>
+    <!-- Afslutter mobile-menu-overlay (Mobilmenuen der åbner) -->
+   
+  </div>
+   <!-- Afslutter navbar (Samler logo, navigation og mobilmenu i én container) -->
+
+</header>
+<!-- Afslutter header og navigation -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 2: HERO-BILLEDE -->
+    
+<main> 
+<!-- MAIN indeholder sidens primære indeholder -->
+
+    <section class="hero">
+    <!-- HERO er sidens store introduktionssektion -->
+
+        <img src="Images/hero-forside.png" alt="bjerge i tåge" class="hero-forside"> 
+        <!-- Viser et stort æstetisk herobillede  -->
+
+        <div class="hero-content">
+        <!-- Samler logo og titel oven på hero-billedet -->
+
+            <img src="Images/sori-logo.png" alt="SORI Logo" class="hero-logo-img">
+            <!-- Viser SORI logoet oven på hero-billedet -->
+
+            <p class="hero-subtitle">En sanselig caféoplevelse</p>
+            <!-- Præsenterer caféens koncept med en kort undertitel -->
+       
+        </div>
+        <!-- Afslutter hero-content -->
+
+    </section>
+    <!-- Afslutter hero-sektion -->
+
+<!-- #endregion -->
+
+
+
+
+
+ <!-- #region SEKTION 3: VORES UNIVERS -->
+
+
+    <section class="univers-section">
+    <!-- Sektionen præsenterer SORI's koncept og visuelle identitet -->
+
+        <div class="univers-container">
+        <!-- Samler billedet og teksten i en fælles container -->
+
+          
+            <div class="univers-image">
+            <!-- Container til det grafiske billede: dansk/koreansk flag -->
+
+                <img src="Images/flag.png" alt="Dansk og koreansk flag der mødes">
+                <!-- Viser det grafiske element med det dansk/koreanske flag -->
+
+            </div>
+            <!-- Afslutter univers-image -->
+
+
+
+       
+            <div class="univers-text">
+            <!-- Container til teksten om SORI's univers (højre side) -->
+
+                <span class="univers-label">Vores univers</span>
+                <!-- Viser en lille overskrift over hovedoverskriften -->
+
+                <h2 class="univers-title">Et møde mellem to kulturer</h2>
+                <!-- Hovedoverskrift for sektionen -->
+                
+                <p class="univers-intro">
+                 <!-- Introducerende tekst om betydningen af SORI -->
+                    SORI betyder “lyd” på koreansk og symboliserer de små sanseindtryk, der tilsammen skaber en oplevelse.
+
+                </p>
+                <!-- Aflsutter introduktionsteksten -->
+
+                <p class="univers-body">
+                 <!-- Uddybende beskrivelse af caféens koncept -->
+                    For os handler det om at den stille ro midt i byen, når du træder indenfor. Vi skruer ned for storbyens larm og op for de små sanseindtryk: duften af aromatisk røg, smagen af to kulturer og lyden af nærvær. Nærvær du kan nyde med familien eller en god ven.
+               
+                </p>
+                <!-- Afslutter uddybende tekst -->
+
+                <p class="univers-highlight">
+                <!-- Fremhæver cafféens vigtigste budskab -->
+                    Vi ønsker at skabe et frirum midt i København – et sted, hvor du kan sænke tempoet, finde ro og nyde øjeblikket.
+
+                </p>
+                <!-- Afslutter vigtigste budskab (fremhævede tekst) -->
+
+            </div>
+            <!-- Afslutter univers-text -->
+
+        </div>
+        <!-- Afslutter univers-container -->
+
+    </section>
+    <!-- Afslutter sektionen: Vores univers -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 4: SIGNATURERETTER -->
+
+    
+    <section class="menu-preview-section">
+    <!-- Sektionen giver brugeren en forsmag på caféens menu -->
+
+        
+        <!-- ANIMEREDE BAGGRUNDSFORMER -->
+
+        <div class="animated-bg">
+        <!-- Container til de bevægende/animerede baggrundsformer -->
+
+            <div class="blob blob-1"></div>
+            <!-- Første animeret baggrundsform -->
+            
+            <div class="blob blob-2"></div>
+            <!-- Anden animeret baggrundsform -->
+            
+            <div class="blob blob-3"></div>
+            <!-- Tredje animeret baggrundsform -->
+
+        </div>
+        <!-- Afslutter animated-bg -->
+
+
+
+       
+
+        <div class="menu-preview-container">
+        <!-- Samler overskrifter, menukort og CTA-knap -->
+
+            <h2 class="menu-main-title">En smag af to verdener</h2>
+            <!-- Hovedoverskrift for menuoversigt (preview) -->
+
+            <p class="menu-subtitle">Sydkoreanske smage møder danske traditioner</p>
+            <!-- Underoverskrift, der beskriver madkonceptet -->
+            
+            <h3 class="menu-category-title">Signaturretter med røg</h3>
+            <!-- Underoverskrift for de udvalgte signaturretter -->
+
+            
+
+           <img src="Images/stjerne-ikon.png" alt="stjerneikon" class="stjerne-ikon-lille moerk-stjerne">
+           <!-- Indsætter stjerneikon (logoets stjerne) -->
+
+
+
+
+
+            <!-- MENUKORT (3 RETTER) -->
+
+            <div class="menu-cards-grid">
+            <!-- Container, der samler de tre menukort -->
+
+
+
+
+
+                <!-- FØRSTE KORT -->
+
+                <article class="menu-card">
+                <!-- ARTICLE indeholder et selvstændigt menukort -->
+
+                    <div class="card-image">
+                    <!-- Container til rettens billede -->
+
+                        <img src="Images/koreansk vaffel.png" alt="Korean Chicken & Waffle">
+                        <!-- Viser billede af Korean Chicken & Waffle -->
+
+                    </div>
+                    <!-- Afslutter card-image -->
+
+
+                    <div class="card-content">
+                    <!-- Samler rettens navn, beskrivelse og pris -->
+
+                        <div>
+                        <!-- Samler rettens navn, beskrivelse og pris -->  
+                        
+                            <h4 class="card-title">Korean Chicken &amp; Waffle</h4>
+                            <!-- Viser rettens navn -->
+
+                            <p class="card-desc">
+                            <!-- Beskriver rettens ingredienser og servering -->
+                                Dansk kærnemælksvaffel med koreansk sprød kylling, gochujang-honning og friske urter. Serveres med en let røget aroma.
+                            
+                            </p>
+                            <!-- Afslutter rettens beskrivelse -->
+
+                        </div>
+                        <!-- Afslutter gruppen med titel og beskrivelse -->
+
+                        <span class="card-price">125 ,-</span>
+                        <!-- Viser rettens pris -->
+
+                    </div>
+                    <!-- Afslutter card-content -->
+
+                </article>
+                <!-- Afslutter første menukort -->
+
+
+
+
+
+                <!-- ANDET KORT -->
+
+                <article class="menu-card">
+                <!-- ARTICLE indeholder det andet selvstændige menukort -->
+
+                    <div class="card-image">
+                    <!-- Container til rettens billede -->
+
+                        <img src="Images/smurrebrod.png" alt="Smoked bulgogi smørrebrød">
+                       <!-- Container til rettens billede -->
+
+                    </div>
+                    <!-- Afslutter card-image -->
+
+
+                    <div class="card-content">
+                    <!-- Samler rettens navn, beskrivelse og pris -->
+
+                        <div>
+                        <!-- Grupperer rettens titel og beskrivelse  -->
+
+                            <h4 class="card-title">Smoked bulgogi smørrebrød</h4>
+                            <!-- Viser rettens navn --> 
+
+                            <p class="card-desc">
+                            <!-- Beskriver rettens ingredienser og servering -->
+                                Dansk rugbrød med koreansk marineret oksekød, syltede agurker, sesam og gochujang-mayo. Serveres under en glasklokke med æbletræsrøg.
+
+                            </p>
+                            <!-- Afslutter rettens beskrivelse -->
+
+                        </div>
+                        <!-- Afslutter gruppen med titel og beskrivelse -->
+                        
+                        <span class="card-price">119 ,-</span>
+                        <!-- Viser rettens pris -->
+                    
+                    </div>
+                    <!-- Afslutter card-content -->
+                
+                </article>
+                <!-- Afslutter andet menukort -->
+
+
+
+
+
+                <!-- TREDJE KORT -->
+
+                <article class="menu-card">
+                <!-- ARTICLE indeholder det andet selvstændige menukort -->
+
+                    <div class="card-image">
+                    <!-- Container til rettens billede -->
+
+                        <img src="Images/laksemadder.png" alt="Laks á la Korea">
+                        <!-- Container til rettens billede -->
+                    
+                    </div>
+                    <!-- Afslutter card-image -->
+
+
+                    <div class="card-content">
+                    <!-- Samler rettens navn, beskrivelse og pris -->
+
+                        <div>
+                        <!-- Grupperer rettens titel og beskrivelse -->
+
+                            <h4 class="card-title">Nordisk laks á la Korea</h4>
+                            <!-- Viser rettens navn -->
+
+                            <p class="card-desc">
+                            <!-- Beskriver rettens ingredienser og servering -->
+                                Dansk rugbrød med røget laks, koreansk kimchi, hytteost, forårsløg, æg og sesam. Serveres med en nordisk bøgetræs aroma.
+                           
+                            </p>
+                            <!-- Afslutter rettens beskrivelse -->
+
+                        </div>
+                         <!-- Afslutter gruppen med titel og beskrivelse -->
+
+                        <span class="card-price">109 ,-</span>
+                         <!-- Viser rettens pris -->
+
+                    </div>
+                    <!-- Afslutter card-content -->
+
+                </article>
+                <!-- Afslutter tredje menukort -->
+
+            </div>
+            <!-- Afslutter menu-cards-grid -->
+
+
+
+
+
+       <!-- CTA-KNAP: MENU -->
+
+            <a href="menu.html" class="menu-knappen">Gå til menuen</a>
+             <!-- CTA-knap, der sender brugeren videre til den fulde menu -->
+
+        </div>
+        <!-- Afslutter menu-preview-container -->
+
+    </section>
+    <!-- Afslutter menu-preview-sektionen -->
+     
+    <!-- #endregion -->
+
+    
+
+    
+
+
+<!-- #region SEKTION 5: VORES BÆREDYGTIGE VÆRDIER -->
+
+    <section class="values-section">
+    <!-- Sektionen præsenterer caféens bæredygtige værdier -->
+
+        <div class="values-container">
+        <!-- Samler overskriften og de tre værdier -->
+
+            <h2 class="values-main-title">Vores bæredygtige værdier</h2>
+            <!-- Hovedoverskrift for værdierne -->
+
+            <div class="values-grid">
+            <!-- Container til de tre værdikort --> 
+                
+
+
+
+
+                <!-- VÆRDI 1: RØG MED OMTANKE -->
+
+                <div class="value-item">
+                 <!-- Container til den første værdi -->
+
+                    <div class="value-icon">
+                    <!-- Container til værdiens ikon -->
+
+                        <img src="Images/værdi1.png" alt="Røg med omtanke">
+                        <!-- Viser et ikon, der repræsenterer røg med omtanke -->
+
+                    </div>
+                    <!-- Afslutter value-icon -->
+
+
+                    <h3 class="value-title">Røg med omtanke</h3>
+                     <!-- Overskrift for den første værdi -->
+
+                    <p class="value-desc">
+                    <!-- Beskrivelse af den første værdi -->
+                        Vi bruger naturligt æbletræ til vores sanselige røgserveringer og begrænser forbruget.
+                    
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+
+                </div>
+                <!-- Afslutter første værdi -->
+
+
+
+
+
+                <!-- VÆRDI 2: LOKALE RÅVARER -->
+
+                <div class="value-item">
+                <!-- Container til den anden værdi -->
+
+                    <div class="value-icon">
+                    <!-- Container til værdiens ikon -->
+             
+                        <img src="Images/værdi2.png" alt="Lokale råvarer">
+                        <!-- Viser et ikon, der repræsenterer lokale råvarer -->
+
+                    </div>
+                    <!-- Afslutter value-icon -->
+
+                    <h3 class="value-title">Lokale råvarer</h3>
+                     <!-- Overskrift for den anden værdi -->
+
+                    <p class="value-desc">
+                    <!-- Beskrivelse af den anden værdi -->
+                        Vi prioriterer danske, lokale og sæsonbaserede råvarer.
+                   
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+                    
+                </div>
+                <!-- Afslutter anden værdi -->
+
+
+
+
+
+                <!-- Værdi 3: MINDRE MADSPILD -->
+
+                <div class="value-item">
+                <!-- Container til den anden værdi -->
+
+                    <div class="value-icon">
+                    <!-- Container til værdiens icon -->
+
+                        <img src="Images/værdi3.png" alt="Mindre madspild">
+                        <!-- Viser et ikon, der repræsenterer mindre madspild -->
+                    
+                    </div>
+                    <!-- Afslutter value-icon -->
+
+                    <h3 class="value-title">Mindre madspild</h3>
+                     <!-- Overskrift for den tredje værdi -->
+                    
+                     <p class="value-desc">
+                    <!-- Beskrivelse af den tredje værdi -->
+                        Vi udnytter råvarerne bedst muligt og genbruger overskydende ingredienser.
+                    
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+                
+                </div>
+                <!-- Afslutter tredje værdi -->
+
+            </div>
+            <!-- Afslutter values-grid -->
+             
+        </div>
+        <!-- Afslutter values-container -->
+
+    </section>
+    <!-- Afslutter sektionen med bæredygtige værdier -->
+    
+    <!-- "endregion" -->
+
+
+
+
+
+<!-- #region SEKTION 6: KIG FORBI SORI -->
+
+    <section class="visit-section">
+    <!-- Sektionen opfordrer brugeren til at besøge caféen -->
+
+
+
+
+
+ <!-- ANIMEREDE BAGGRUNDSFORMER -->
+       <div class="animated-bg">
+        <!-- Container til de animerede baggrundsformer -->
+
+            <div class="blob blob-1"></div>
+            <!-- Første animeret baggrundsform -->
+
+            <div class="blob blob-2"></div>
+            <!-- Anden animeret baggrundsform -->
+
+            <div class="blob blob-3"></div>
+            <!-- Tredje animeret baggrundsform -->
+
+        </div>
+        <!-- Afslutter animated-bg -->
+        
+
+
+
+
+        <!-- Animeret baggrundsformer -->
+
+        <div class="visit-bg">
+        <!-- Container til de animerede baggrundsformer -->
+
+            <div class="visit-wave visit-wave-1"></div>
+            <!-- Første animeret bølge -->
+
+
+            <div class="visit-wave visit-wave-2"></div>
+            <!-- Anden animeret bølge -->
+
+        </div>
+        <!-- AFslutter visit-bg -->
+
+
+        <div class="visit-container">
+        <!-- Samler tekst, knap og billede i sektionen -->
+            
+            <div class="visit-text">
+            <!-- Container til overskrift, tekst og CTA-knap -->
+
+                <h2 class="visit-title">Kig forbi SORI</h2>
+                <!-- Overskrift, der inviterer brugeren til caféen -->
+
+                <p class="visit-subtitle">
+                <!-- Kort tekst om caféens placering (undertitlen) -->
+                    En caféoplevelse i hjertet af<br>
+                    Idre København
+
+                </p>
+                <!-- Afslutter undertitlen -->
+
+                <a href="besoeg-os.html" class="visit-btn">Besøg os</a>
+                <!-- CTA-knap, der linker til siden Besøg os -->
+            
+            </div>
+            <!-- Afslutter visit-text -->
+
+
+
+
+
+<!-- BILLEDE AF CAFEINDGANG -->
+            
+            <div class="visit-image">
+            <!-- Container til billedet af caféens indgang -->
+
+         
+                <img src="Images/indgang.png" alt="Indgangen til SORI i Indre København">
+                <!-- Viser et billede af caféens indgang -->
+
+            </div>
+            <!-- Afsluter visit-image -->
+
+        </div>
+        <!-- Afslutter visit-container -->
+
+    </section>
+    <!-- Afslutter kig forbi SORI -->
+
+</main> 
+<!-- Afslutter MAIN og dermed sidens primære indhold -->
+
+<!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 7: SCROLL TO TOP -->
+
+    <div class="scroll-top-bar">
+    <!-- Container til knappen, der fører brugeren tilbage til toppen -->
+    
+        <a href="#top" class="scroll-top-btn" aria-label="Scroll til toppen">
+         <!-- Linker til elementet med id="top" øverst på siden -->
+
+   
+            <img src="Images/scrollknappen.png" alt="Tilbage til toppen">
+             <!-- Viser det grafiske ikon til scroll-to-top-knappen -->
+
+        </a>
+        <!-- Afslutter scroll-top-btn -->
+        
+    </div>
+    <!-- Afslutter scroll-top-bar -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+<!-- #region SEKTION 8: FOOTER -->
+
+    <footer class="site-footer">
+    <!-- FOOTER indeholder sidens afsluttende informationer og kontaktoplysninger -->
+
+        <div class="footer-container">
+         <!-- Samler footerens indhold i én container -->
+            
+
+
+
+
+         <!-- FOOTERENS ØVERSTE DEL -->
+
+            <div class="footer-top">
+             <!-- Indeholder logo og copyright-information -->
+
+                <a href="index.html" class="footer-logo">
+                 <!-- Gør footer-logoet klikbart og linker til forsiden -->
+
+                    <img src="Images/sori-logo.png" alt="SORI Logo">
+                    <!-- Viser SORI-logoet i footeren -->
+
+                </a>
+                <!-- Afslutter logoets link -->
+
+                <p class="footer-copyright">© 2026 SORI. All rights reserved.</p>
+                <!-- Viser copyright-information -->
+
+            </div>
+            <!-- Afslutter footer-top -->
+            
+
+
+
+
+            <!-- FOOTERENS NEDERSTE DEL + SKILLELINJE -->
+
+            <hr class="footer-divider">
+            <!-- Indsætter en vandret skillelinje mellem footerens indhold -->
+
+    
+
+            <!-- FOOTER INFO  -->
+
+            <div class="footer-info">
+             <!-- Samler adresse, åbningstider, kontakt og arrangementer -->
+
+
+
+            <!-- ADRESSE -->
+                
+                <div class="footer-block">
+                 <!-- Container til caféens adresse -->
+                
+
+                    <h4 class="footer-heading">Find os:</h4>
+                    <!-- Overskrift til adresseoplysninger -->
+
+                    <p>SORI café, Gothersgade 1, 1123 København K</p>
+                    <!-- Viser caféens adresse -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens adressen) --> 
+                
+                
+
+                <!-- ÅBNINGSTIDER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens åbningstider -->
+
+                    <h4 class="footer-heading">Åbningstider:</h4>
+                    <!-- Overskrift til åbningstider -->
+
+                    <p>Lørdag - Søndag: 09.00 - 18.30</p>
+                    <!-- Viser weekendens åbningstider -->
+
+
+                    <p>Mandag - Fredag: 08.00 - 17.00</p>
+                    <!-- Viser hverdagens åbningstider -->
+
+                </div>
+                <!-- Afsllutter footer-block (caféens åbningstider) -->
+                 
+
+                
+                <!-- KONTAKTOPLYSNINGER -->
+
+                <div class="footer-block">
+                <!-- Container til caféens kontaktoplysninger -->
+
+                    <h4 class="footer-heading">Har du spørgsmål?</h4>
+                    <!-- Overskrift til kontaktoplysninger -->
+
+                    <p>Tlf: <a href="tel:+4512345678">+45 12 34 56 78</a></p>
+                    <!-- Opretter et telefonlink, så brugeren kan ringe direkte -->
+
+                    <p>E-mail: <a href="mail:info@soricafe.dk">info@soricafe.dk</a></p>
+                    <!-- Opretter et mailto-link, så brugeren kan sende en e-mail -->
+
+                    <p>Instagram: <a href="https://instagram.com" target="_blank">soricafe</a></p>
+                    <!-- Linker til Instagram og åbner linket i en ny fane -->
+
+                </div>
+                <!-- Afslutter footer-block (caféens kontaktoplysninger) -->
+
+
+
+                <!-- ARRANGEMENTER OG EVENTS -->
+
+                <div class="footer-block footer-events">
+                <!-- Container til information om private arrangementer -->
+
+                    <h4 class="footer-heading">Arrangementer &amp; Events</h4>
+                    <!-- Overskrift til arrangementer og events -->
+
+                    <p>
+                    <!-- Beskrivende tekst om private arrangementer og events -->
+                        Vi åbner gerne dørene uden for normal åbningstid eller private events med skræddersyet koreansk-nordisk servering.
+                    
+                    </p>
+                    <!-- Afslutter beskrivelsen -->
+
+                    <p class="footer-note">(Ring til os og hør nærmere.)</p>
+                    <!-- Viser en afsluttende kontaktopfordring -->
+
+                </div>
+                <!-- Afslutter footer-events (information om caféens private arrangementer/events) -->
+
+            </div>
+            <!-- Afslutter footer-info (adresse, åbningstider, kontakt og arrangementer) -->
+        
+        </div>
+        <!-- Afslutter footer-container (Det der samler footerens indhold i én container) -->
+
+    </footer>
+    <!-- Afslutter site-footer (sidens afsluttende informationer og kontaktoplysninger) -->
+    
+    <!-- #endregion -->
+
+
+
+
+
+</body>
+<!-- Afslutter sidens synlige indhold -->
+
+</html>
+<!-- Afslutter hele HTML-dokumentet -->

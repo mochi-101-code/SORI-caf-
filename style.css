@@ -1,0 +1,2372 @@
+* { /* * angiver "universel selector", der rammer alle HTML-elemeneterne på hjemmesiden. Det betyder at stylingreglen gælder for samtlige elementer. */
+    margin: 0; /* Fjerner browserens standardydre margin på alle elementer. Det sikrer, at der ikke automatisk kommer uønsket afstand rundt om elementerne.  */
+    padding: 0; /* Fjerner browserens standardindre afstand på alle elementer. Det giver større kontrol over elementernes placering og afstande. */
+    box-sizing: border-box; /* Sørger for, at elementernes samlede bredde og højde inkluderer både padding og border. Det gør det lettere at styre størrelsen på elementerne og skaber et mere forudsigeligt layout. */
+} /* Afslutter CSS-reglen og markerer slutningen på stylingreglerne for den universelle selector. */
+
+
+
+
+/* FORSIDE */
+
+/* #region SEKTION 1: NAVIGATION OG HERO-BILLEDE */
+
+.navbar {
+    position: relative; /* Gør bjælken til en fast ramme så menupunkterne kan centreres indeni den. */
+    width: 100%; /* Får bjælken til at fylde hele skærmens bredde. */
+    display: flex; /* Sætter logoet og menuen ved siden af hinanden på én linje. */
+    align-items: center; /* Sørger for, at logoet og teksten står helt lige ud for hinanden i højden. */
+    padding: 30px 60px; /* Giver luft indvendigt, -30px foroven/forneden, og 60px i siderne. */
+    font-family: 'Montserrat', sans-serif; /* Bestemmer skrifttypen i menuen. */
+}
+.logo img {
+    height: 60px; /* Hvor stor logoet skal være */
+    display: block; /* Logoet bliver til en ren boks, i stedet for at blive behandlet som tekst.  */
+}
+.nav-links { /* Styrer placeringen af menupunkterne */
+    position: absolute; /* Sætter forside, menu og besøg os i midten af skærmen) */
+    left: 50%; /* Sætter forside, menu og besøg os i midten af skærmen) */
+    transform: translateX(-50%); /* Sætter forside, menu og besøg os i midten af skærmen) */
+    display: flex; /* Stiller ordene på en vandret rlkke ved siden af hinanden på en pæn måde. */
+    gap: 150px; /* God luft mellem Forside, Menu og Besøg os */
+}
+.nav-links a { /* Styrer udseendet og effekterne af menupunkterne */
+    text-decoration: none; /* Fjerner standardstregen under links */
+    color: #4A3A2E; /* Gør menupunkternes farve brun */
+    font-size: 25px; /* Bestemmer tekstens størrelse */
+    font-weight: 400; /* Gør slriften "normal" tykkelse (ikke fed) */
+    padding-bottom: 10px; /* Lægger 10 pixels luft mellem stregen og menupunktet */
+    transition: opacity 0.2s; /* Blød overgang på 0,2, sekunder, når man kører musen hen over ordet.  */
+}
+.nav-links a:hover { /* Styrer hvad der sker med menupunktet, når brugeren peger på det med musen */
+    opacity: 0.5; /* Menupunktet fader ud, så det giver brugeren et visuelt tegn på, at menupunktet er klikbar, når man klikker hen over det.  */
+}
+.nav-links a.active { /* Markerer det menupunkt for den side, brugeren er inde på lige nu, så man altid kan se, hvor på hjemmesiden man befinder sig. */
+    border-bottom: 2.5px solid #4A3A2E; /* Tegner en 1,5px tyk, fast streg under det aktive menupunkt inkl. farve */
+}
+.hero { /* Mit store hero-billede øverst på forsiden */
+    position: relative; /* Gør boksen til en fast boks som tingene kan rette sig ind eftere. 
+    width: 100%; /* Får sektionen til at fylde hele skærmens bredde. */
+    height: 72vh; /* Sætter billedets højde til 72% af skærmens højde (vh = viewport height) */
+    min-height: 520px; /* Sikrer at boksen aldrig bliver lavere end 520 pixels (f.eks. på en meget lav skærm). */
+    display: flex; /* Sætter indholdet (mit logo og undertitel) helt præcist i midten */
+    justify-content: center;/* -/- */
+    align-items: center; /* -/-  */
+    text-align: center; /* Centrerer teksten på billedet */
+}
+
+
+
+
+
+/* Placerer hero-billedet som baggrund i sektionen */
+
+.hero > img:first-child,
+.hero-forside,
+.hero-bg {
+/* Vælger de tre forskellige CSS-selectors, som skal have den samme styling. */
+/* Det betyder at reglen gælder for alle tre */
+    position: absolute;
+    /* Gør det muligt at placere billedet frit oven på andre elementer i sektionen. */
+    width: 100%;
+    /* Sørger for, st billedet fylder hele sektionens bredde. */
+    height: 100%;
+    /* Sørger for, at billedet fylder hele sektionens højde. */
+    object-fit: cover;
+    /* Sørger for, at billedet fylder hele området uden at blive strukket. */
+    /* Noget af billedet kan dog blive beskåret. */
+    z-index: 1;
+    /* Bestemmer billedets placering i lagene. */
+    /* Her placeres det i lag 1, så det kan ligge bag andre elementer med en højere z-index. */
+}
+/* Afslutter CSS-regen */
+
+
+
+
+
+.hero-content { /* Styrer den usynlige boks, der samler mit logo og min tekst oven på forsidebilledet */
+    position: relative; /* Lægger logoet og teksten forrest, så de ikke gemmer sig bag ved billedet */
+    z-index: 2; /* -/- */
+    display: flex; /* Stabler logoet og teksten oven på hinanden, så ledes at logoet står pænt over teksten "En sanselig caféoplevelse" */
+    flex-direction: column; /* -/- */
+    align-items: center; /* Sætter begge dele helt præcist i midten */
+}
+.hero-content img { /* Det store logo der ligger oven på mit forsidebillede */
+    width: 700px; /* Gør logoet 700px bredt på almindelige skærme */
+    max-width: 80vw; /* Sikrer, at logoet aldrig bliver bredere en 80% af skærmen, så det også passer ind til ne mobil. */
+    margin-bottom: 50px; /* Ligger 14px's luft under logoet ned til undertitlen. */
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 2: VORES UNIVERS. */
+.univers-section {
+    padding: 50px 24px; /* Mindre luft på mobilskærme */
+    background-color: #ffffff;
+}
+
+.univers-container {
+    max-width: 500px; /* Holder teksten pænt samlet på mobil */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column-reverse; /* Bytter om på rækkefølgen: Tekst øverst, flag nederst */
+    align-items: center;
+    text-align: center; /* Centrerer al tekst på mobil som på dit billede */
+    gap: 36px; /* Luft mellem teksten og flaget */
+}
+
+/* Flag-kolonne (nederst på mobil) */
+.univers-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.univers-image img {
+    width: 50%; /* Gør flaget mindre på mobil, så det passer til layoutet */
+    max-width: 240px;
+    height: auto;
+    display: block;
+}
+
+/* Tekst-kolonne (øverst på mobil) */
+.univers-text {
+    width: 100%;
+}
+
+.univers-label {
+    font-family: 'Montserrat', sans-serif;
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+    color: #2E3A2A;
+    margin-bottom: 10px;
+}
+
+.univers-title {
+    font-family: 'Playfair Display', serif; /* Matcher serif-overskriften på dit billede */
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #2E3A2A;
+    margin-bottom: 18px;
+}
+
+.univers-intro {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #8F9379;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.univers-body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #2E3A2A;
+    line-height: 1.65;
+    margin-bottom: 22px;
+}
+
+.univers-highlight {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2c382d;
+    line-height: 1.6;
+}
+
+
+
+/* ==========================================================================
+   DESKTOP-VISNING (Fra 992px og op - dit oprindelige 2-kolonne layout)
+   ========================================================================== */
+
+   
+@media (min-width: 992px) {
+    .univers-section {
+        padding: 120px 60px;
+    }
+
+    .univers-container {
+        max-width: 1320px;
+        flex-direction: row; /* Stiller flaget til venstre og teksten til højre igen */
+        text-align: left; /* Venstrestiller teksten på desktop */
+        gap: 100px; /* Justeret en smule så det ikke presser på mindre laptops (du kan ændre til 150px) */
+    }
+
+    .univers-image {
+        flex: 1;
+    }
+
+    .univers-image img {
+        width: 100%;
+        max-width: 540px;
+    }
+
+    .univers-text {
+        flex: 1.2;
+        max-width: 660px;
+    }
+
+    .univers-label {
+        font-size: 30px;
+        margin-bottom: 14px;
+    }
+
+    .univers-title {
+        font-family: 'Montserrat', sans-serif; /* Skifter tilbage til din oprindelige font på desktop (fjern linjen hvis du vil beholde serif) */
+        font-size: 62px;
+        font-weight: 600;
+        margin-bottom: 26px;
+    }
+
+    .univers-intro {
+        font-size: 25px;
+        line-height: 1.6;
+        margin-bottom: 32px;
+    }
+
+    .univers-body {
+        font-size: 22px;
+        line-height: 1.8;
+        margin-bottom: 32px;
+    }
+
+    .univers-highlight {
+        font-size: 22px;
+        line-height: 1.7;
+    }
+}
+/* #endregion */
+
+
+/* #region SEKTION 3: SIGNATURRETTER OG MENUVISNING */
+
+.menu-preview-section {
+    position: relative; /* Gør sektionen til referencepunkt for elementer, der placeres ovenpå den */
+    overflow: hidden; /* Skjuler indhold, der bevæger sig uden for sektionens kanter */
+    padding: 100px 60px 110px; /* Tilføjer luft: 100px øverst, 60px i siderne og 110px nederst */
+    background-color: #848775; /* Giver sektionen en grønlig baggrundsfarve */
+    text-align: center; /* Centrerer teksten i sektionen */
+}
+
+/* Indholdet placeres oven på baggrundsanimationen */
+.menu-preview-container {
+    position: relative; /* Gør det muligt at styre containerens placering i forhold til andre elementer */
+    z-index: 1; /* Sørger for, at indholdet ligger foran baggrundsanimationen */
+    max-width: 1200px; /* Begrænser containerens maksimale bredde */
+    margin: 0 auto; /* Centrerer containeren vandret på siden */
+}
+
+/* Styling af sektionens hovedoverskrift */
+.menu-main-title {
+    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-size: 46px; /* Bestemmer overskriftens størrelse */
+    font-weight: 600; /* Gør overskriften halvfed */
+    color: #253326; /* Giver overskriften en mørkegrøn farve */
+    margin-bottom: 12px; /* Tilføjer 12px afstand under overskriften */
+}
+
+/* Styling af teksten under hovedoverskriften */
+.menu-subtitle {
+    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-size: 20px; /* Bestemmer undertitlens størrelse */
+    font-weight: 400; /* Giver teksten normal tykkelse */
+    color: #2c382d; /* Giver teksten en mørkegrøn farve */
+    margin-bottom: 34px; /* Tilføjer afstand under undertitlen */
+}
+
+/* Styling af overskrifterne over menukortene */
+.menu-category-title {
+    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-size: 44px; /* Bestemmer kategorioverskriftens størrelse */
+    font-weight: 600; /* Gør overskriften halvfed */
+    color: #253326; /* Giver overskriften en mørkegrøn farve */
+    margin-bottom: 16px; /* Tilføjer afstand under kategorioverskriften */
+}
+
+
+
+
+
+/* MENUKORT – GRID OG OPBYGNING */
+
+/* Opretter et grid med tre kolonner til menukortene */
+.menu-cards-grid {
+    display: grid; /* Bruger CSS Grid til at organisere menukortene */
+    grid-template-columns: repeat(3, 1fr); /* Fordeler kortene i tre lige brede kolonner */
+    gap: 32px; /* Tilføjer 32px afstand mellem kortene */
+    margin-bottom: 56px; /* Tilføjer afstand under hele rækken af kort */
+    text-align: left; /* Venstrestiller teksten inde i kortene */
+}
+
+/* Styling af det enkelte menukort */
+.menu-card {
+    background-color: #ffffff; /* Giver menukortet en hvid baggrund */
+    border-radius: 14px; /* Gør kortets hjørner afrundede */
+    overflow: hidden; /* Skjuler indhold, der går uden for kortets afrundede kanter */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14); /* Tilføjer en let skygge under kortet */
+    display: flex; /* Bruger Flexbox til at organisere indholdet i kortet */
+    flex-direction: column; /* Placerer kortets indhold lodret */
+    transition: transform 0.25s ease; /* Gør ændringer i kortets placering mere glidende */
+}
+
+/* Styling af billedområdet øverst i menukortet */
+.card-image {
+    width: 100%; /* Får billedområdet til at fylde hele kortets bredde */
+    height: 245px; /* Giver billedområdet en fast højde */
+    overflow: hidden; /* Skjuler dele af billedet, der går uden for billedområdet */
+}
+
+/* Tilpasser selve billedet i menukortet */
+.card-image img {
+    width: 100%; /* Får billedet til at fylde hele bredden */
+    height: 100%; /* Får billedet til at fylde hele højden */
+    object-fit: cover; /* Beskærer billedet, så det fylder området uden at blive forvrænget */
+    display: block; /* Fjerner ekstra mellemrum under billedet */
+}
+
+/* Styling af tekstområdet under billedet */
+.card-content {
+    padding: 24px 24px 22px; /* Tilføjer indvendig afstand omkring teksten */
+    flex: 1; /* Lader tekstområdet fylde den resterende plads i kortet */
+    display: flex; /* Bruger Flexbox til at organisere teksten */
+    flex-direction: column; /* Placerer tekstens elementer lodret */
+    justify-content: space-between; /* Fordeler indholdet, så der kommer afstand mellem elementerne */
+}
+
+/* Styling af navnet på retten */
+.card-title {
+    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-size: 24px; /* Bestemmer rettens overskriftstørrelse */
+    font-weight: 600; /* Gør overskriften halvfed */
+    color: #253326; /* Giver overskriften en mørkegrøn farve */
+    margin-bottom: 12px; /* Tilføjer afstand under rettens navn */
+}
+
+/* Styling af beskrivelsen af retten */
+.card-desc {
+    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-size: 20px; /* Bestemmer beskrivelsens skriftstørrelse */
+    line-height: 1.5; /* Giver ekstra lodret afstand mellem tekstlinjerne */
+    color: #555b55; /* Giver beskrivelsen af alle kort, en afdæmpet grågrøn farve */
+    margin-bottom: 24px; /* Tilføjer afstand under beskrivelsen */
+}
+
+/* Styling og placering af prisen */
+.card-price {
+    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-size: 24px; /* Bestemmer prisens skriftstørrelse */
+    font-weight: 600; /* Gør prisen halvfed */
+    color: #253326; /* Giver prisen en mørkegrøn farve */
+    align-self: flex-end; /* Placerer prisen i nederste højre hjørne af kortet */
+}
+
+
+
+
+
+/* KNAP – GÅ TIL MENUEN */
+
+/* Grundlæggende styling af knappen under menukortene */
+.menu-knappen {
+    display: inline-block; /* Gør det muligt at tilføje bredde og højde omkring linket */
+    background-color: #dfd2be; /* Bestemmer knappens baggrundsfarve */
+    color: #253326; /* Bestemmer tekstens farve */
+    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-size: 25px; /* Bestemmer tekstens størrelse */
+    font-weight: 500; /* Giver teksten en mellemtyk skrift */
+    text-decoration: none; /* Fjerner understregningen fra linket */
+    padding: 16px 46px; /* Tilføjer luft omkring teksten: 16px lodret og 46px vandret */
+    border-radius: 1000px; /* Gør knappens hjørner helt afrundede */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Tilføjer en diskret skygge omkring knappen */
+    transition: background-color 0.2s ease, transform 0.2s ease; /* Gør farve- og bevægelsesændringer glidende */
+}
+
+/* Ændrer knappens udseende, når brugeren holder musen hen over den */
+.menu-knappen:hover {
+    background-color: #d4c4ac; /* Gør knappens baggrund lidt mørkere */
+    transform: translateY(-5px); /* Flytter knappen 5px opad */
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 4: BÆREDYGTIGE VÆRDIER */
+
+/* Den overordnede sektion med caféens bæredygtige værdier. */
+.values-section {
+    padding: 130px 60px 140px; /* Skaber afstand omkring indholdet i sektionen. */
+    background-color: #ffffff; /* Giver sektionen en hvid baggrund. */
+    text-align: center; /* Centrerer tekst og indhold. */
+}
+
+/* Begrænser bredden på indholdet og centrerer det på siden. */
+.values-container {
+    max-width: 1300px; /* Bredere container, så der er god plads til større ikoner og tekst */
+    margin: 0 auto; /* Centrerer containeren vandret. */
+}
+
+/* Overskriften for sektionen med bæredygtige værdier. */
+.values-main-title {
+    font-family: 'Cormorant Garamond', serif; /* Vælger skrifttypen til overskriften. */
+    font-size: 62px; /* Før: 48px */
+    font-weight: 600; /* Bestemmer tykkelsen på overskriften. */
+    color: #2c382d; /* Giver overskriften en mørkegrøn farve. */
+    margin-bottom: 85px; /* Skaber afstand mellem overskriften og værdierne. */
+}
+
+/* Opretter et grid med tre kolonner til de bæredygtige værdier. */
+.values-grid {
+    display: grid; /* Bruger CSS Grid til at organisere elementerne. */
+    grid-template-columns: repeat(3, 1fr); /* Opretter tre lige brede kolonner. */
+    gap: 70px; /* Skaber afstand mellem kolonnerne. */
+    align-items: start; /* Sørger for, at elementerne starter i samme højde. */
+}
+
+/* Samler ikon, overskrift og beskrivelse for hver værdi. */
+.value-item {
+    display: flex; /* Gør det muligt at arrangere indholdet fleksibelt. */
+    flex-direction: column; /* Placerer ikon, overskrift og tekst lodret. */
+    align-items: center; /* Centrerer elementerne vandret. */
+}
+
+/* Større plads til dine egne indsatte billeder/ikoner */
+.value-icon {
+    width: 110px;  /* Før: 76px */
+    height: 110px; /* Før: 76px */
+    margin-bottom: 30px; /* Skaber afstand mellem ikonet og overskriften. */
+    display: flex; /* Gør det muligt at centrere ikonet. */
+    justify-content: center; /* Centrerer ikonet vandret. */
+    align-items: center; /* Centrerer ikonet lodret. */
+}
+
+/* Tilpasser billederne, så de passer ind i ikonernes størrelse. */
+.value-icon img {
+    width: 100%; /* Får billedet til at fylde hele ikonets bredde. */
+    height: 100%; /* Får billedet til at fylde hele ikonets højde. */
+    object-fit: contain; /* Bevarer billedets proportioner uden at beskære det. */
+    display: block; /* Fjerner eventuel ekstra plads under billedet. */
+}
+
+/* Overskriften til den enkelte bæredygtige værdi. */
+.value-title {
+    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-size: 25px; /* Før: 20px */
+    font-weight: 600; /* Gør overskriften tydeligere. */
+    color: #2c382d; /* Giver teksten en mørkegrøn farve. */
+    margin-bottom: 16px; /* Skaber afstand ned til beskrivelsen. */
+}
+
+/* Beskrivende tekst under hver bæredygtig værdi. */
+.value-desc {
+    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-size: 18px; /* Før: 14px */
+    font-weight: 400; /* Giver teksten normal tykkelse. */
+    color: #555b55; /* Giver teksten en afdæmpet mørkegrå farve. */
+    line-height: 1.7; /* Skaber luft mellem tekstlinjerne. */
+    max-width: 350px; /* Lidt bredere tekstfelt til den større skrift */
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 5: KIG FORBI SORI */
+
+/* Den samlede sektion med information og billede om at besøge caféen. */
+.visit-section {
+    position: relative; /* Gør sektionen til reference for de absolut placerede baggrundselementer. */
+    overflow: hidden; /* Skjuler baggrundselementer, der bevæger sig uden for sektionen. */
+    padding: 110px 60px; /* Skaber afstand omkring indholdet. */
+    background-color: #dfd7ca; /* Varm lys sand-/beigefarve */
+}
+
+/* Bløde baggrundsbølger i sandnuancer */
+
+/* Samler baggrundsbølgerne bag sektionens indhold. */
+.visit-bg {
+    position: absolute; /* Gør det muligt at placere baggrunden uafhængigt af indholdet. */
+    inset: 0; /* Får elementet til at dække hele sektionen. */
+    z-index: 0; /* Placerer baggrunden bag det øvrige indhold. */
+    pointer-events: none; /* Sørger for, at baggrundselementet ikke forhindrer klik. */
+}
+
+/* Grundindstillinger for de bløde, organiske baggrundsbølger. */
+.visit-wave {
+    position: absolute; /* Gør det muligt at placere hver bølge individuelt. */
+    border-radius: 50%; /* Gør bølgerne runde. */
+    filter: blur(70px); /* Slører kanterne, så bølgerne får et blødt udtryk. */
+}
+
+/* Første baggrundsbølge i sektionen. */
+.visit-wave-1 { /* vælger elementet visit-wave-1, så det kan få sin egen styling. */
+    width: 650px; /* Bestemmer bølgens bredde. */
+    height: 650px; /* Bestemmer bølgens højde. */
+    background: #cfc4b2; /* Giver bølgen en varm sandfarve. */
+    top: -20%; /* Placerer bølgen delvist uden for sektionens top. */
+    left: -10%; /* Placerer bølgen delvist uden for sektionens venstre side. */
+}/* Afslutter CSS-reglen */
+
+/* Anden baggrundsbølge i sektionen. */
+.visit-wave-2 { /* vælger elementet visit-wave-1, så det kan få sin egen styling. */
+    width: 700px; /* Bestemmer bølgens bredde */
+    height: 700px; /* Bestemmer bølgens højde */
+    background: #ebe4d8;
+    /* Giver bølgen   */
+    bottom: -25%;
+    right: 15%;
+}
+
+/* Samler tekst og billede i en fælles container. */
+.visit-container {
+    position: relative; /* Gør containeren til reference for indholdet. */
+    z-index: 1; /* Sørger for, at indholdet ligger foran baggrundsbølgerne. */
+    max-width: 1140px; /* Begrænser containerens maksimale bredde. */
+    margin: 0 auto; /* Centrerer containeren på siden. */
+    display: flex; /* Placerer tekst og billede ved siden af hinanden. */
+    align-items: center; /* Centrerer tekst og billede lodret. */
+    justify-content: space-between; /* Fordeler pladsen mellem tekst og billede. */
+    gap: 80px; /* Skaber afstand mellem de to kolonner. */
+}
+
+/* Venstre kolonne */
+
+/* Styrer tekstindholdet i venstre side af sektionen. */
+.visit-text {
+    flex: 1; /* Giver tekstkolonnen mulighed for at fylde den tilgængelige plads. */
+    text-align: center; /* Centrerer teksten. */
+    display: flex; /* Gør det muligt at arrangere indholdet fleksibelt. */
+    flex-direction: column; /* Placerer tekst og knap lodret. */
+    align-items: center; /* Centrerer indholdet vandret. */
+}
+
+/* Hovedoverskriften i Kig forbi SORI-sektionen. */
+.visit-title {
+    font-family: 'Cormorant Garamond', serif; /* Vælger skrifttypen til overskriften. */
+    font-size: 65px; /* Skriftstørrelsen på (Kig forbi SORI) */
+    font-weight: 600; /* Bestemmer overskriftens tykkelse. */
+    color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
+    margin-bottom: 24px; /* Skaber afstand ned til undertitlen. */
+}
+
+/* Undertitlen under hovedoverskriften. */
+.visit-subtitle {
+    font-family: sans-serif; /* Vælger en sans-serif skrifttype. */
+    font-size: 30px; /* Bestemmer tekstens størrelse. */
+    font-weight: 400; /* Giver teksten normal tykkelse. */
+    color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
+    line-height: 1.5; /* Skaber luft mellem tekstlinjerne. */
+    margin-bottom: 42px; /* Skaber afstand ned til knappen. */
+}
+
+/* KIG FORBI SORI - CTA */
+
+/* Udseendet af knappen, der leder brugeren videre til besøgsiden. */
+.visit-btn {
+    display: inline-block; /* Gør linket muligt at formatere som en knap. */
+    background-color: #939b86; /* Giver knappen en afdæmpet grøn baggrund. */
+    color: #2E3A2A; /* Bestemmer tekstens farve. */
+    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-size: 20px; /* Bestemmer tekstens størrelse. */
+    font-weight: 600; /* Gør knappens tekst tydeligere. */
+    text-decoration: none; /* Fjerner standardstregen under linket. */
+    padding: 18px 64px; /* Skaber indvendig afstand omkring teksten. */
+    border-radius: 999px; /* Gør knappens hjørner helt runde. */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14); /* Tilføjer en diskret skygge. */
+    transition: background-color 0.2s ease, transform 0.2s ease; /* Gør hover-effekten blød. */
+}
+
+/* Hover-effekt, når brugeren fører musen hen over knappen. */
+.visit-btn:hover {
+    background-color: #848d77; /* Ændrer knappens baggrundsfarve. */
+    transform: translateY(-2px); /* Løfter knappen en smule op. */
+}
+
+/* Højre kolonne med organisk afrundet billede */
+
+/* Styrer placeringen af billedet i højre side. */
+.visit-image {
+    flex: 1; /* Giver billedkolonnen mulighed for at fylde den tilgængelige plads. */
+    display: flex; /* Gør det muligt at centrere billedet. */
+    justify-content: center; /* Centrerer billedet vandret. */
+}
+
+/* Bestemmer billedets størrelse og form. */
+.visit-image img {
+    width: 100%; /* Lader billedet fylde hele kolonnens bredde. */
+    max-width: 440px; /* Begrænser billedets maksimale bredde. */
+    height: 540px; /* Bestemmer billedets højde. */
+    object-fit: cover; /* Beskærer billedet, så det udfylder området uden at blive forvrænget. */
+    display: block; /* Fjerner eventuel ekstra plads under billedet. */
+    /* Asymmetrisk organisk form som i dit Figma-design */
+    border-radius: 220px 180px 190px 210px / 240px 210px 230px 220px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08); /* Tilføjer en diskret skygge omkring billedet. */
+}
+
+/* #endregion */
+
+
+ /* #region SEKTION 6: BEVÆGENDE BAGGRUND */
+
+@keyframes floatWave1 {
+    0%   { transform: translate(0, 0) scale(1); }
+    50%  { transform: translate(320px, 140px) scale(1.2); }
+    100% { transform: translate(150px, 280px) scale(0.95); }
+}
+
+@keyframes floatWave2 {
+    0%   { transform: translate(0, 0) scale(1); }
+    50%  { transform: translate(-340px, -160px) scale(1.25); }
+    100% { transform: translate(-140px, -260px) scale(1.05); }
+}
+
+@keyframes floatWave3 {
+    0%   { transform: translate(0, 0) scale(1); }
+    50%  { transform: translate(-260px, 160px) scale(1.2); }
+    100% { transform: translate(280px, -140px) scale(0.9); }
+}
+
+
+/* Container til de svævende baggrundsbølger */
+.animated-bg {
+    position: absolute; /* Placerer baggrundscontaineren uafhængigt af indholdet. */
+    inset: 0; /* Får containeren til at dække hele sektionen. */
+    z-index: 0; /* Placerer animationen bag indholdet. */
+    overflow: hidden; /* Skjuler dele af animationen, der går uden for containeren. */
+    pointer-events: none; /* Sørger for, at animationen ikke blokerer klik. */
+}
+
+/* Grundindstillinger for de organiske baggrundsformer. */
+.blob {
+    position: absolute; /* Gør det muligt at placere hver form individuelt. */
+    border-radius: 50%; /* Gør formerne runde. */
+    filter: blur(55px); /* Slører kanterne for at skabe et blødt udtryk. */
+    opacity: 0.95; /* Bestemmer formens gennemsigtighed. */
+}
+
+/* Mørk olivengrøn bølge */
+.blob-1 {
+    width: 650px;
+    height: 650px;
+    background: #535844;
+    top: -15%;
+    left: -10%;
+    animation: floatWave1 7s ease-in-out infinite alternate;
+}
+
+/* Lys, varm sand-/cremefarvet bølge */
+.blob-2 {
+    width: 620px;
+    height: 620px;
+    background: #dfd3bc;
+    bottom: -15%;
+    right: -5%;
+    animation: floatWave2 8s ease-in-out infinite alternate;
+}
+
+/* Lys røg-nuance i midten */
+.blob-3 {
+    width: 560px;
+    height: 560px;
+    background: #c7c9b8;
+    top: 20%;
+    left: 30%;
+    animation: floatWave3 6.5s ease-in-out infinite alternate;
+}
+
+/* #endregion */
+
+
+
+
+
+
+/* MENUSIDE */
+
+/* #region SEKTION 1: HERO-TITEL OG MENUOVERSIGT */
+   
+/* Bestemmer udseendet af hero-overskriften på siden. */
+.hero-title {
+  font-family: Georgia, 'Times New Roman', serif; /* Vælger en klassisk serif-skrifttype. */
+  font-size: 110px; /* Bestemmer overskriftens størrelse. */
+  color: #2E3A2A; /* Giver overskriften en afdæmpet grøn farve. */
+  margin-bottom: 10px; /* Skaber afstand under overskriften. */
+  font-weight: bold; /* Gør overskriften fed. */text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); /* Lægger en blød skygge på teksten */
+}
+
+.hero-subtitle { /* Styrer "En sanselig caféoplevelse", der står lige under mit logo på forsiden */
+    color: #F6F4EE; /* Gør teksten helt hvid */
+   font-family: 'Montserrat', sans-serif;
+    font-size: 43px; /* Gør bogstaverne 50px store */
+    font-weight: 500; /* Gør skriften en lille smule kraftigere end normal tekst */
+    letter-spacing: 2.0px; /* Lægger en smule ekstra luft mellem hvrt enkelt bogstav */
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); /* Lægger en blød skygge på teksten */
+}
+/* #endregion */
+
+
+/* #region SEKTION 2: KATEGORIPILLER */
+
+/* Sørger for at siden scroller blødt ved klik på en pille */
+html {
+  scroll-behavior: smooth; /* Gør scroll-bevægelsen blød, når brugeren klikker på et kategorilink. */
+}
+
+/* Containeren fylder hele sidens bredde */
+.kategori-nav {
+  display: flex; /* Placerer kategoripillerne ved siden af hinanden. */
+  justify-content: space-between; /* Fordeler pillerne med plads imellem sig. */
+  align-items: center; /* Centrerer pillerne lodret. */
+  width: 100%; /* Får navigationen til at fylde hele sidens bredde. */
+  box-sizing: border-box; /* Medregner padding og border i elementets samlede bredde. */
+  gap: 50px; /* Mellemrum mellem knapperne */
+  padding: 28px 24px; /* Luft ude i siderne og top/bund */
+  margin-top: 40px; /* Skaber afstand over kategorinavigationen. */
+}
+
+/* Knapperne vokser automatisk og fylder pladsen ud */
+.kategori-pille {
+  flex: 1; /* Gør alle 6 knapper lige brede på tværs af hele skærmen */
+  display: inline-flex; /* Gør det muligt at centrere indholdet i hver pille. */
+  align-items: center; /* Centrerer teksten lodret. */
+  justify-content: center; /* Centrerer teksten vandret. */
+  text-align: center; /* Centrerer teksten, hvis den fylder flere linjer. */
+  
+  background-color: #d6c8b6; /* Giver pillerne en beige baggrund. */
+  color: #2E3A2A; /* Bestemmer tekstens farve. */
+  text-decoration: none; /* Fjerner standardunderstregningen fra links. */
+  font-family: 'Montserrat', sans-serif; /* Vælger en sans-serif skrifttype. */
+  font-size: 20px; /* Bestemmer tekstens størrelse. */
+  font-weight: 600; /* Gør teksten tydeligere. */
+  line-height: 1.2; /* Bestemmer afstanden mellem tekstlinjer. */
+  
+  /* Kategpripillerne design */
+  height: 58px; /* Større højde */
+  padding: 0 16px; /* Skaber indvendig afstand i siderne. */
+  border-radius: 999px; /* Gør knapperne helt afrundede. */
+  
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.14); /* Tilføjer en diskret skygge på pillerne. */
+  transition: transform 0.2s ease, background-color 0.2s ease; /* Gør hover-effekten blød. */
+}
+
+/* Hover-effekt */
+.kategori-pille:hover {
+  background-color: #cbbba6; /* Ændrer baggrundsfarven, når musen føres over knappen. */
+  transform: translateY(-2px); /* Løfter knappen en smule op. */
+}
+/* #endregion */
+
+
+/* #region SEKTION 3: SIGNATURRETTER */
+
+/* Signaturretter kort */
+.signatur-sektion {
+  background-color: #9e9f8e; /* Giver sektionen en afdæmpet grøn baggrund. */
+  padding: 64px 24px 40px 24px; /* Skaber afstand omkring indholdet. */
+  text-align: center; /* Centrerer indholdet i sektionen. */
+  margin-top: 40px; /* Skaber afstand over sektionen. */
+}
+
+/* Sørger for at kort-rækken har samme maksimale bredde og centreres */
+.signatur-sektion .menu-cards-grid {
+  max-width: 1170px; /* Begrænser kortenes samlede bredde. */
+  margin-left: auto; /* Hjælper med at centrere kortene vandret. */
+  margin-right: auto; /* Hjælper med at centrere kortene vandret. */
+}
+/* #endregion */
+
+
+/* #region CAFEENS KLASSIKERE */
+
+/* Selve sektionen med luft over og under */
+.klassikere-sektion {
+  background-color: #9e9f8e; /* Giver sektionen en afdæmpet grøn baggrund. */
+  padding: 64px 24px 72px 24px; /* Skaber indvendig afstand omkring indholdet. */
+  margin-top: 48px;    /* Luft over sektionen */
+  margin-bottom: 48px; /* Luft under sektionen */
+  text-align: center; /* Centrerer tekst og indhold. */
+}
+
+/* Stjerneikonet under overskriften */
+.stjerne-ikon {
+  width: 60px; /* Angiver størrelsen på stjerneikonet */
+  height: auto; /* Bevarer ikonets proportioner. */
+  display: block; /* Gør ikonet til et blokelement. */
+  margin: 24px auto 36px auto; /* 24px luft over, 36px luft ned til kortene */
+}
+
+/* Begrænser bredden på klassikernes menukort og centrerer rækken. */
+.klassikere-sektion .menu-cards-grid {
+  max-width: 1140px; /* Begrænser kortenes samlede bredde. */
+  margin-left: auto; /* Hjælper med at centrere kortene vandret. */
+  margin-right: auto; /* Hjælper med at centrere kortene vandret. */
+}
+
+
+
+/* Sørger for at alle fire kort får samme højde */
+.klassikere-sektion .menu-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sørger for at indholdet fordeles ens i kortene */
+.klassikere-sektion .card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sørger for at priserne placeres i samme højde */
+.klassikere-sektion .card-price {
+  margin-top: auto;
+}
+
+/* #endregion */
+
+
+/* #region TILVALG */
+
+/* Beige-boks med ekstra tilvalg til menuen. */
+.tilvalg-boks {
+  background-color: #d6c8b6; /* Giver boksen en beige baggrund. */
+  max-width: 680px; /* Begrænser boksens maksimale bredde. */
+  margin: 0 auto; /* Centrerer boksen vandret. */
+  padding: 36px 24px; /* Skaber indvendig afstand omkring indholdet. */
+  border-radius: 14px; /* Afrunder boksens hjørner. */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.20); /* Tilføjer en diskret skygge. */
+  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  color: #2E3A2A; /* Bestemmer tekstens farve. */
+}
+
+/* Overskriften for tilvalgsboksen. */
+.tilvalg-titel {
+  font-size: 35px; /* Bestemmer overskriftens størrelse. */
+  font-weight: 700; /* Gør overskriften fed. */
+  margin: 0 0 28px 0; /* Fjerner standardmargener og skaber afstand under overskriften. */
+  font-family: 'Cormorant Garamond', Georgia, serif; /* Vælger skrifttypen til overskriften. */
+  line-height: normal; /* Linjeafstanden er normal */
+}
+
+/* Skaber afstand mellem de enkelte tilvalg. */
+.tilvalg-item {
+  margin-bottom: 22px; /* Skaber afstand under hvert tilvalg. */
+}
+
+/* Fjerner den nederste afstand på det sidste tilvalg. */
+.tilvalg-item:last-child {
+  margin-bottom: 0; /* Undgår unødvendig luft under det sidste element. */
+}
+
+/* Navnet på det enkelte tilvalg. */
+.tilvalg-navn {
+  font-size: 18px; /* Bestemmer tekstens størrelse. */
+  font-weight: 400; /* Gør teksten tydeligere. */
+  margin: 0 0 10px 0; /* Skaber afstand under navnet. */
+  line-height: 2;
+}
+
+/* Prisen på det enkelte tilvalg. */
+.tilvalg-pris {
+  font-size: 18px; /* Bestemmer tekstens størrelse. */
+  font-weight: 450; /* Gør prisen tydeligere. */
+  margin: 0; /* Fjerner standardmargenen. */
+}
+
+
+/* Tvinger rækken med 'grid-4' til at vise 4 kort side om side */
+.klassikere-sektion .menu-cards-grid.grid-4 {
+  display: grid; /* Bruger CSS Grid til at organisere kortene. */
+  grid-template-columns: repeat(4, 1fr); /* Opretter fire lige brede kolonner. */
+  gap: 24px; /* Skaber afstand mellem kortene. */
+}
+
+/* Gør stjernen inde i den beige boks lille */
+.stjerne-ikon-lille {
+  width: 50px; /* Bestemmer ikonets bredde. */
+  height: auto; /* Bevarer ikonets proportioner. */
+  display: block; /* Gør ikonet til et blokelement. */
+  margin: 12px auto; /* Centrerer ikonet og skaber afstand over og under. */
+}
+
+/* #endregion */
+
+
+/* #region ALLERGENER SEKTION */
+
+/* Den overordnede sektion med information om allergener. */
+.allergener-sektion {
+  background-color: #d6c8b6; /* Samme sandfarve som dine piller og tilvalgsbokse */
+  padding: 72px 24px; /* Skaber afstand omkring indholdet. */
+  text-align: center; /* Centrerer tekst og indhold. */
+  margin-top: 48px; /* Skaber afstand over sektionen. */
+}
+
+/* Begrænser bredden på allergeninformationen og centrerer indholdet. */
+.allergener-indhold {
+  max-width: 680px; /* Begrænser bredden, så teksten bryder pænt på 3 linjer */
+  margin: 0 auto; /* Centrerer indholdet vandret. */
+}
+
+/* Overskriften i allergensektionen. */
+.allergener-titel {
+  font-family: 'Cormorant Garamond', Georgia, serif; /* Vælger skrifttypen til overskriften. */
+  font-size: 45px; /* Bestemmer overskriftens størrelse. */
+  font-weight: 700; /* Gør overskriften fed. */
+  color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
+  margin: 0 0 28px 0; /* Skaber afstand under overskriften. */
+}
+
+/* Brødteksten med allergeninformation. */
+.allergener-tekst {
+  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  font-size: 18px; /* Bestemmer tekstens størrelse. */
+  line-height: 1.7; /* Skaber luft mellem tekstlinjerne. */
+  color: #2E3A2A; /* Bestemmer tekstens farve. */
+  margin: 0 0 24px 0; /* Skaber afstand under teksten. */
+}
+/* #endregion */
+
+
+
+
+
+/* BESØG OS-SIDE */
+
+/* #region SEKTION 1: HERO OG OVERSKRIFT */
+
+/* Hvid overskrift til Besøg os-hero */
+.hero-title-light {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; /* Vælger en serif-skrifttype til overskriften. */
+  font-size: 80px; /* Bestemmer overskriftens størrelse. */
+  color: #ffffff; /* Gør overskriften hvid. */
+  margin-bottom: 16px; /* Skaber afstand under overskriften. */
+  font-weight: bold; /* Gør overskriften fed. */
+}
+
+/* Hvid undertekst der bryder pænt på to linjer */
+.hero-subtitle-light {
+  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  font-size: 25px; /* Bestemmer undertekstens størrelse. */
+  line-height: 1.6; /* Skaber luft mellem tekstlinjerne. */
+  color: #ffffff; /* Gør teksten hvid. */
+  max-width: 620px; /* Gør at teksten bryder på 2 linjer som på billedet */
+  margin: 0 auto; /* Centrerer teksten vandret. */
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 2: KATEGORIPILLER – STICKY NAVIGATION */
+
+
+/* Holder kategoripillerne fast øverst, når brugeren scroller */
+.kategori-nav {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 16px 32px;
+    box-shadow: 0 4px 12px #8F9379;
+}
+/* #endregion */
+
+
+/* #region SEKTION 3: CAFEENS BILLEDGALLERI */
+
+/* Den overordnede sektion med cafébillederne */
+.cafe-gallery-section {
+  background-color: #dccbb8; /* Giver hele sektionen en beige baggrundsfarve. */
+  margin-top: 60px; /* Skaber afstand over sektionen, så der kommer luft ned fra hero-billedet. */
+  padding: 80px 20px; /* Skaber indvendig afstand: 80px i top og bund samt 20px i siderne. */
+  color: #1f1f1f; /* Bestemmer standard tekstfarve i sektionen. */
+}
+
+/* Containeren, der holder styr på galleriets samlede bredde */
+.gallery-container {
+  max-width: 1100px; /* Begrænser indholdets maksimale bredde, så det ikke bliver for bredt på store skærme. */
+  margin: 0 auto; /* Centrerer containeren vandret på siden. */
+}
+
+/* Overskriftsområdet over billederne */
+.gallery-header {
+  text-align: center; /* Centrerer teksten i overskriftsområdet. */
+  max-width: 640px; /* Begrænser tekstens bredde, så den er lettere at læse. */
+  margin: 0 auto 48px auto; /* Centrerer området og skaber 48px afstand under overskriften. */
+}
+
+/* Den lille undertitel over hovedoverskriften */
+.gallery-subtitle {
+  font-size: 40px; /* Bestemmer undertitlens tekststørrelse. */
+  font-weight: 600; /* Gør teksten lidt tykkere og mere tydelig. */
+  letter-spacing: 0.05em; /* Øger afstanden en smule mellem bogstaverne. */
+  margin: 0 0 8px 0; /* Fjerner standardmargener og skaber 8px afstand under teksten. */
+  color: #2E3A2A; /* Giver undertitlen en mørkegrå farve. */
+}
+
+/* Hovedoverskriften i galleriet */
+.gallery-header h2 {
+  font-size: 40px; /* Bestemmer overskriftens størrelse. */
+  margin: 0 0 12px 0; /* Fjerner standardmargener og skaber 12px afstand under overskriften. */
+  font-weight: 600; /* Gør overskriften tydelig med en lidt tykkere skrifttykkelse. */
+  color: #2E3A2A;
+}
+
+.gallery-description {
+font-size: 20px;
+line-height: 1.7;
+color: #2E3A2A;
+font-family: 'Montserrat', sans-serif;
+}
+
+/* Grid-systemet, der placerer billederne i galleriet */
+.gallery-grid {
+  display: grid; /* Bruger CSS Grid til at organisere billederne i et gitter. */
+  grid-template-columns: repeat(2, 1fr); /* Opretter to lige brede kolonner, så billederne står ved siden af hinanden. */
+  gap: 24px; /* Skaber 24px afstand mellem billederne både vandret og lodret. */
+}
+
+/* Den enkelte billedboks i galleriet */
+.gallery-item {
+  border-radius: 16px; /* Afrunder hjørnerne på billedboksene. */
+  overflow: hidden; /* Skjuler den del af billedet, der går uden for de afrundede hjørner. */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Tilføjer en diskret skygge omkring billedet, så det får lidt dybde. */
+  aspect-ratio: 4 / 3; /* Sørger for, at alle billedbokse har samme billedformat på 4:3. */
+}
+
+/* Selve billederne inde i billedboksene */
+.gallery-item img {
+  width: 100%; /* Får billedet til at fylde hele billedboksens bredde. */
+  height: 100%; /* Får billedet til at fylde hele billedboksens højde. */
+  object-fit: cover; /* Tilpasser billedet til boksen uden at forvrænge det. Eventuelle overskydende dele beskæres. */
+  display: block; /* Fjerner den lille standardafstand, som billeder ellers kan få under sig. */
+  transition: transform 0.4s ease; /* Gør ændringer i billedets størrelse eller placering bløde over 0,4 sekunder. */
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 4: BESØGSINFORMATION OG LAYOUT */
+
+/* Baggrund og afstand omkring hele informationssektionen, på besøg os siden */
+.besoeg-sektion {
+  background-color: #d6c8b6;
+  padding: 80px 40px 80px 40px; 
+  margin-top: 30px;              /* Den hvide luft over sektionen */
+  margin-bottom: 0px;           /* <-- RET DENNE LINJE til 48px for at få samme hvide luft ned til footeren */
+}
+
+/* Opdeler indholdet i to kolonner */
+.besoeg-grid {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: stretch;
+}
+
+/* Opstiller indholdet i venstre og højre kolonne lodret */
+.besoeg-venstre,
+.besoeg-hoejre {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* =========================================
+   SEKTION 6: ARRANGEMENTER OG EVENTS
+   ========================================= */
+
+/* Første styling af event-kortet */
+.event-kort {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 110px;
+}
+
+/* Sørger for at teksten ligger oven på baggrundsbilledet */
+.event-tekst-lag {
+  position: relative;
+  z-index: 2;
+}
+
+/* Yderligere styling af event-kortet */
+.event-kort {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 220px; /* Sikrer at teksten aldrig rammer bjergtoppen */
+}
+
+/* Placering og udseende af det dekorative bjergbillede */
+.event-bjerg { 
+  position: absolute !important;
+  top: auto !important;        /* Nullstiller enhver regel, der trækker billedet op */
+  bottom: -585px !important;    /* Skubber billedet langt ned mod kanten */
+  right: -200px !important;
+  width: 1000px !important;
+  height: auto !important;
+  margin: 0 !important;
+  display: block !important;
+  pointer-events: none;
+  opacity: 0.5;
+}
+/* #endregion */
+
+
+/* #region SEKTION 5: INFORMATIONSKORT */
+
+/* Udseende og placering af informationsboksene */
+.info-kort {
+  background-color: #9e9f8e;
+  border-radius: 16px;
+  padding: 44px 48px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+  text-align: left;
+  color: #1a1a1a;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Overskrift i informationskortene */
+.info-titel {
+  font-size: 26px;
+  font-weight: 700;
+  color: #253326;
+  margin: 0 0 20px 0;
+}
+
+/* Underoverskrift i informationskortene */
+.info-undertitel {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+/* Almindelig brødtekst i informationskortene */
+.info-tekst {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 14px 0;
+}
+
+/* Fremhævet tekst med fed skrift */
+.info-tekst-fed {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 0 0 12px 0;
+}
+
+/* Afstand over kontaktoplysningerne */
+.kontakt-info {
+  margin-top: 20px;
+
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 6: GOOGLE MAPS-KNAP OG KORT */
+
+/* =========================================
+   SEKTION 4: GOOGLE MAPS-KNAP
+   ========================================= */
+
+/* Udseende og placering af knappen til Google Maps */
+.maps-knap {
+  display: inline-block;
+  margin-top: 16px;
+  background-color: #2b352c;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Ændrer knappens farve og løfter den let ved hover */
+.maps-knap:hover {
+  background-color: #1e261f;
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SEKTION 5: KORT OG BILLEDE
+   ========================================= */
+
+/* Ramme omkring kortbilledet */
+.kort-ramme {
+  height: 440px;
+  border-radius: 16px;
+  overflow: hidden; /* Gør billedets hjørner runde */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+}
+
+/* Gør hele kortområdet klikbart */
+.kort-ramme a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Tilpasser billedet, så det fylder hele rammen */
+.kort-ramme img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Fylder hele boksen ud uden at forvrænge kortet */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Lille zoom-effekt når man holder musen henover kortet */
+.kort-ramme:hover img {
+  transform: scale(1.03);
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 7: SKJUL MOBILMENU PÅ DESKTOP */
+
+
+/* Skjuler checkbox, burgermenu og mobilmenu-overlay */
+.menu-toggle,
+.burger-btn,
+.mobile-menu-overlay {
+  display: none;
+}
+
+/* #endregion */
+
+
+
+
+
+/* FÆLLES-ELEMENTER */
+
+/* #region SEKTION 1: SCROLL TIL TOPPEN-SEKTION */
+
+html {
+/* Glidende scroll på hele siden */
+    scroll-behavior: smooth; /* Gør det muligt at rulle blødt mellem sidens sektioner. */
+}
+
+/* Den hvide bjælke, der indeholder knappen til toppen af siden. */
+.scroll-top-bar {
+    background-color: #ffffff; /* --- Gør hele bjælken hvid --- */
+    padding: 20px 60px; /* --- Skaber luft, så det flugter med margen --- */
+    display: flex; /* --- Gør det nemt at større hvor ikoet skal ligge henne i bjælken/boksen --- */
+    justify-content: flex-end; /* Placerer ikonet helt ude til højre */
+    align-items: center; /* --- Centrerer ikonet lodret, så det ligger præcis i midten mellem top- og bundkanten af den hvide bjælke. --- */
+}
+
+/* Gør linket til toppen af siden til en klikbar knap. */
+.scroll-top-btn {
+    display: inline-flex; /* Gør linket til en boks der kan få fast størrelse */
+    align-items: center; /* Styrer plaveringen lodret */
+    justify-content: center; /* Styrer placeringen vandret */
+    width: 90px;  /* Knappens bredde */
+    height: 90px; /* Knappens højde */
+    cursor: pointer; /* Ændrer musepilen til en klik-hånd, nr man peger på knappen */
+    transition: transform 0.25s ease, opacity 0.25s ease; /* Gør hover-effekten (bevægelse og gennemsigtighed) blød i stedet for brat. */
+}
+
+/* Tilpasser billedet eller ikonet inde i scroll-knappen. */
+.scroll-top-btn img {
+    width: 100%; /* Får billedet til at fylde hele knappens bredde. */
+    height: 100%; /* Får billedet til at fylde hele knappens højde. */
+    object-fit: contain; /* Bevarer billedets proportioner uden at beskære det. */
+    display: block; /* Fjerner eventuel ekstra plads under billedet. */
+}
+
+/* Hover-effekt på knappen til toppen af siden. */
+.scroll-top-btn:hover {
+    transform: translateY(-4px); /* Løfter sig let når man holder musen over */
+    opacity: 0.85; /* Gør knappen en smule gennemsigtig. */
+}
+
+/* #endregion */
+
+
+/* #region FOOTER (Til alle undersider) */
+
+/* Den overordnede footer nederst på hjemmesiden. */
+.site-footer {
+    background-color: #cfc4b2; /* Giver footeren en varm sandfarvet baggrund. */
+    color: #2c382d; /* Bestemmer standardtekstfarven i footeren. */
+    padding: 50px 50px 45px; /* Skaber afstand omkring footerens indhold. */
+}
+
+/* Samler footerens indhold og begrænser bredden. */
+.footer-container {
+    max-width: 1320px; /* Bredere desktop-ramme */
+    margin: 0 auto; /* Centrerer indholdet vandret. */
+}
+
+/* Top-række med større logo og copyright */
+
+/* Placerer logo og copyright på hver sin side af den øverste footerrække. */
+.footer-top {
+    display: flex; /* Placerer logo og copyright ved siden af hinanden. */
+    justify-content: space-between; /* Placerer logoet til venstre og copyright til højre. */
+    align-items: center; /* Centrerer elementerne lodret. */
+    padding-bottom: 32px; /* Skaber afstand under den øverste række. */
+}
+
+/* Bestemmer størrelsen på logoet i footeren. */
+.footer-logo img {
+    height: 62px; /* Større og tydeligere SORI-logo */
+    width: auto; /* Bevarer logoets proportioner. */
+    display: block; /* Fjerner eventuel ekstra plads under billedet. */
+}
+
+/* Udseendet af copyright-teksten i footeren. */
+.footer-copyright {
+    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-size: 18px; /* Større og mere læselig tekst */
+    font-weight: 400; /* Giver teksten normal tykkelse. */
+    color: #2c382d; /* Giver teksten en mørkegrøn farve. */
+}
+
+/* Tynd vandret linje under logoet */
+
+/* Skaber en vandret opdeling mellem footerens øverste række og informationen nedenunder. */
+.footer-divider {
+    border: none; /* Fjerner browserens standardkant. */
+    border-top: 1px solid rgba(44, 56, 45, 0.45); /* Tilføjer en tynd, let gennemsigtig linje. */
+    margin-bottom: 56px; /* Skaber afstand under linjen. */
+}
+
+
+
+/* Desktop-grid til footer: 3 kolonner side om side i stedet for én lang lodret liste */
+
+/* Organiserer footerens information i tre kolonner. */
+.footer-info {
+    display: grid; /* Bruger CSS Grid til at placere informationen. */
+    grid-template-columns: 1fr 1fr 1.4fr; /* Opretter tre kolonner, hvor den sidste er bredere. */
+    gap: 50px 70px; /* Bestemmer afstanden mellem rækker og kolonner. */
+    max-width: 100%; /* Lader grid'et fylde hele containerens bredde. */
+    text-align: left; /* Venstrestiller teksten. */
+}
+
+/* Grundudseendet for de enkelte informationsblokke i footeren. */
+.footer-block {
+    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-size: 18px; /* Øget skriftstørrelse for bedre læsbarhed */
+    line-height: 1.75; /* Skaber luft mellem tekstlinjerne. */
+    color: #2c382d; /* Giver teksten en mørkegrøn farve. */
+}
+
+/* Overskrifterne i footerens informationsblokke. */
+.footer-heading {
+    font-size: 20px; /* Tydelige overskrifter */
+    font-weight: 600; /* Gør overskrifterne tydeligere. */
+    color: #2c382d; /* Giver overskrifterne en mørkegrøn farve. */
+    margin-bottom: 10px; /* Skaber afstand ned til indholdet. */
+}
+
+/* Placerer "Arrangementer & Events" i hele 3. kolonne til højre på desktop */
+.footer-events {
+    grid-column: 3; /* Placerer elementet i tredje kolonne. */
+    grid-row: 1 / span 2; /* Lader elementet fylde to rækker i grid'et. */
+}
+
+/* Bestemmer udseendet af links i footerens informationsblokke. */
+.footer-block a {
+    color: #2c382d; /* Giver links samme farve som den øvrige tekst. */
+    text-decoration: none; /* Fjerner standardunderstregningen på links. */
+}
+
+/* Tilføjer en understregning, når brugeren holder musen over et footerlink. */
+.footer-block a:hover {
+    text-decoration: underline; /* Understreger linket ved hover. */
+}
+
+/* Fremhæver en særlig note i footeren. */
+.footer-note {
+    font-weight: 600; /* Gør noten mere fremtrædende. */
+    margin-top: 14px; /* Skaber afstand over noten. */
+}
+
+/* #endregion */
+
+
+
+
+
+/* RESPONSIVT DESIGN */
+
+/* #region SEKTION 1: RESPONSIVT DESIGN – TABLET (769px til 991px) */
+
+
+@media (min-width: 769px) and (max-width: 991px) {
+
+    /* NAVIGATION & BURGERMENU */
+
+    /* Tilpasser afstand og indretning af navigationen på tablet */
+    .navbar {
+        padding: 24px 32px;
+    }
+
+    /* Reducerer afstanden mellem navigationslinks */
+    .nav-links {
+        gap: 55px;
+    }
+
+    /* Tilpasser skriftstørrelsen på navigationslinks */
+    .nav-links a {
+        font-size: 20px;
+    }
+
+    /* Reducerer logoets størrelse */
+    .logo img {
+        height: 52px;
+    }
+
+
+    /* HERO */
+
+    /* Tilpasser hero-sektionens højde til tablet */
+    .hero {
+        height: 65vh;
+        min-height: 430px;
+    }
+
+    /* Tilpasser bredden på billedet eller logoet i hero-sektionen */
+    .hero-content img {
+        width: 560px;
+        max-width: 75vw;
+    }
+
+    /* Reducerer skriftstørrelsen på hero-undertitlen */
+    .hero-subtitle {
+        font-size: 38px;
+    }
+
+    /* Tilpasser størrelsen på hero-overskrifterne */
+    .hero-title,
+    .hero-title-light {
+        font-size: 3.5rem;
+    }
+
+
+    /* VORES UNIVERS */
+
+    /* Tilpasser afstandene omkring sektionen */
+    .univers-section {
+        padding: 80px 32px;
+    }
+
+    /* Placerer billede og tekst ved siden af hinanden */
+    .univers-container {
+        max-width: 900px;
+        flex-direction: row;
+        text-align: left;
+        gap: 40px;
+    }
+
+    /* Tilpasser billedets plads i layoutet */
+    .univers-image {
+        flex: 0.9;
+    }
+
+    /* Tilpasser billedets bredde */
+    .univers-image img {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    /* Tilpasser tekstområdets plads i layoutet */
+    .univers-text {
+        flex: 1.1;
+    }
+
+    /* Tilpasser størrelsen på den lille tekstlabel */
+    .univers-label {
+        font-size: 20px;
+    }
+
+    /* Tilpasser overskriftens størrelse */
+    .univers-title {
+        font-size: 38px;
+    }
+
+    /* Tilpasser skriftstørrelsen på brødtekst og fremhævet tekst */
+    .univers-intro,
+    .univers-body,
+    .univers-highlight {
+        font-size: 17px;
+    }
+
+
+    /* MENUFORVISNING PÅ FORSIDEN */
+
+    /* Tilpasser afstandene omkring menuvisningen */
+    .menu-preview-section {
+        padding: 80px 32px;
+    }
+
+    /* Tilpasser hovedoverskriftens størrelse */
+    .menu-main-title {
+        font-size: 38px;
+    }
+
+    /* Tilpasser kategorioverskrifternes størrelse */
+    .menu-category-title {
+        font-size: 36px;
+    }
+
+    /* Viser menukortene i to kolonner */
+    .menu-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    /* Tilpasser højden på billederne i menukortene */
+    .card-image {
+        height: 210px;
+    }
+
+    /* Tilpasser beskrivelsesteksten på menukortene */
+    .card-desc {
+        font-size: 17px;
+    }
+
+
+    /* VÆRDIER */
+
+    /* Tilpasser afstandene omkring værdier-sektionen */
+    .values-section {
+        padding: 90px 32px;
+    }
+
+    /* Tilpasser hovedoverskriftens størrelse og afstand */
+    .values-main-title {
+        font-size: 46px;
+        margin-bottom: 55px;
+    }
+
+    /* Viser værdikortene i tre kolonner */
+    .values-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    /* Tilpasser størrelsen på ikonerne */
+    .value-icon {
+        width: 85px;
+        height: 85px;
+    }
+
+    /* Tilpasser overskrifterne i værdikortene */
+    .value-title {
+        font-size: 20px;
+    }
+
+    /* Tilpasser brødteksten i værdikortene */
+    .value-desc {
+        font-size: 16px;
+    }
+
+
+    /* KIG FORBI SORI */
+
+    /* Tilpasser afstandene omkring sektionen */
+    .visit-section {
+        padding: 80px 32px;
+    }
+
+    /* Tilpasser afstanden mellem indholdets elementer */
+    .visit-container {
+        gap: 36px;
+    }
+
+    /* Tilpasser overskriftens størrelse */
+    .visit-title {
+        font-size: 36px;
+    }
+
+    /* Tilpasser undertitlens størrelse */
+    .visit-subtitle {
+        font-size: 19px;
+    }
+
+    /* Tilpasser billedets højde */
+    .visit-image img {
+        height: 420px;
+    }
+
+
+
+    
+    /* MENUSEKTIONER */
+
+    /* Tilpasser afstandene omkring menusektionerne */
+    .signatur-sektion,
+    .klassikere-sektion,
+    .allergener-sektion {
+        padding: 56px 28px;
+    }
+
+    /* Viser klassikernes menukort i to kolonner */
+    .klassikere-sektion .menu-cards-grid.grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
+    /* CAFÉGALLERI */
+
+    /* Tilpasser afstandene omkring cafébilledgalleriet */
+    .cafe-gallery-section {
+        padding: 70px 32px;
+    }
+
+    /* Viser galleriets billeder i to kolonner */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+
+    /* BESØG OS */
+
+    /* Tilpasser afstandene omkring Besøg os-sektionen */
+    .besoeg-sektion {
+        padding: 60px 28px;
+    }
+
+    /* Reducerer afstanden mellem de to kolonner */
+    .besoeg-grid {
+        gap: 24px;
+    }
+
+    /* Reducerer den indvendige afstand i informationskortene */
+    .info-kort {
+        padding: 30px 24px;
+    }
+
+    /* Reducerer overskrifternes størrelse */
+    .info-titel {
+        font-size: 22px;
+    }
+
+    /* Tilpasser højden på kortbilledet */
+    .kort-ramme {
+        height: 360px;
+    }
+
+    /* Tilpasser pladsen under teksten i event-kortet */
+    .event-kort {
+        padding-bottom: 180px;
+    }
+
+    /* Tilpasser bjergbilledets størrelse og placering på tablet */
+    .event-bjerg {
+        width: 750px !important;
+        right: -170px !important;
+        bottom: -420px !important;
+    }
+
+
+    /* FOOTER */
+
+    /* Tilpasser afstandene omkring footeren */
+    .site-footer {
+        padding: 65px 32px;
+    }
+
+    /* Viser footerens informationer i to kolonner */
+    .footer-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+    }
+
+    /* Nulstiller placeringen af event-indholdet i footeren */
+    .footer-events {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+/* #endregion */
+
+
+/* #region SEKTION 2: scroll til toppen knap */
+/* =====================================================
+   RESPONSIVT DESIGN – MOBIL (768px OG UNDER)
+   Tilpasset blandt andet iPhone 16 (393px bredde)
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    /* ---------------------------------------------
+       1. NAVIGATION OG BURGERMENU
+       --------------------------------------------- */
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+    }
+
+    .logo img {
+        height: 45px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .burger-btn {
+        display: block;
+        font-size: 30px;
+        color: #3e352b;
+        cursor: pointer;
+        padding: 4px;
+        user-select: none;
+    }
+
+    /* Viser mobilmenuen, når checkboxen er valgt */
+    .menu-toggle:checked ~ .mobile-menu-overlay {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        background-color: #f7f4ef;
+        z-index: 9999;
+        padding: 32px 28px;
+        box-sizing: border-box;
+    }
+
+    .close-btn {
+        align-self: flex-end;
+        font-size: 40px;
+        font-weight: 200;
+        line-height: 1;
+        color: #4a3f35;
+        cursor: pointer;
+        margin-bottom: 40px;
+        user-select: none;
+    }
+
+    .mobile-nav-list {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .mobile-nav-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-decoration: none;
+        color: #3e352b;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        padding: 24px 0;
+        border-bottom: 1px solid #8c8275;
+    }
+
+
+    /* ---------------------------------------------
+       2. HERO-SEKTIONER
+       --------------------------------------------- */
+
+    .hero {
+        height: 65vh;
+        min-height: 380px;
+    }
+
+    .hero-content img {
+        width: 75vw;
+        max-width: 340px;
+        margin-bottom: 28px;
+    }
+
+    .hero-title,
+    .hero-title-light {
+        font-size: 2.5rem;
+        padding: 0 12px;
+    }
+
+    .hero-subtitle,
+    .hero-subtitle-light {
+        font-size: 1rem;
+        line-height: 1.5;
+        padding: 0 16px;
+    }
+
+
+    /* ---------------------------------------------
+       3. VORES UNIVERS PÅ FORSIDEN
+       --------------------------------------------- */
+
+    .univers-section {
+        padding: 56px 20px;
+    }
+
+    .univers-container {
+        max-width: 600px;
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .univers-image img {
+        width: 65%;
+        max-width: 240px;
+    }
+
+    .univers-title {
+        font-size: 28px;
+    }
+
+    .univers-intro,
+    .univers-body,
+    .univers-highlight {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+
+    /* ---------------------------------------------
+       KATEGORIPILLER – SWIPE PÅ MOBIL
+       --------------------------------------------- */
+
+    .kategori-nav {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 12px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+
+        padding: 16px 20px;
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: none;
+    }
+
+    /* Skjuler scrollbar i Safari, Chrome og Edge */
+    .kategori-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Sørger for, at kategoripillerne beholder deres størrelse */
+    .kategori-pille {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+
+
+    /* ---------------------------------------------
+       4. MENUFORVISNING PÅ FORSIDEN
+       --------------------------------------------- */
+
+    .menu-preview-section {
+        padding: 65px 16px;
+    }
+
+    .menu-main-title {
+        font-size: 32px;
+    }
+
+    .menu-subtitle {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .menu-category-title {
+        font-size: 32px;
+    }
+
+    /* Gør menukortene til en vandret swipe-række */
+    .menu-cards-grid {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+
+        gap: 16px;
+        padding: 0 10vw 24px;
+        margin-inline: 0;
+        max-width: 100%;
+
+        scrollbar-width: thin;
+        scrollbar-color: #2b2b2b rgba(0, 0, 0, 0.15);
+    }
+
+    /* Hvert kort fylder en del af mobilskærmen */
+    .menu-card {
+        flex: 0 0 78vw;
+        width: 78vw;
+        max-width: 320px;
+        scroll-snap-align: center;
+    }
+
+    .card-image {
+        height: 210px;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .card-title {
+        font-size: 22px;
+    }
+
+    .card-desc {
+        font-size: 16px;
+    }
+
+    .card-price {
+        font-size: 22px;
+    }
+
+    .menu-knappen {
+        font-size: 17px;
+        padding: 14px 30px;
+    }
+
+    /* Scrollbarens udseende i Safari, Chrome og Edge */
+    .menu-cards-grid::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .menu-cards-grid::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.15);
+        border-radius: 10px;
+        margin-inline: 20vw;
+    }
+
+    .menu-cards-grid::-webkit-scrollbar-thumb {
+        background: #2b2b2b;
+        border-radius: 10px;
+    }
+
+
+    /* ---------------------------------------------
+       5. VÆRDIER PÅ FORSIDEN
+       --------------------------------------------- */
+
+    .values-section {
+        padding: 65px 20px;
+    }
+
+    .values-main-title {
+        font-size: 34px;
+        margin-bottom: 42px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .value-icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 18px;
+    }
+
+    .value-title {
+        font-size: 20px;
+    }
+
+    .value-desc {
+        font-size: 16px;
+    }
+
+
+    /* ---------------------------------------------
+       6. KIG FORBI SORI PÅ FORSIDEN
+       --------------------------------------------- */
+
+    .visit-section {
+        padding: 65px 20px;
+    }
+
+    .visit-container {
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .visit-title {
+        font-size: 32px;
+    }
+
+    .visit-subtitle {
+        font-size: 17px;
+        margin-bottom: 28px;
+    }
+
+    .visit-btn {
+        font-size: 17px;
+        padding: 15px 34px;
+    }
+
+    .visit-image {
+        width: 100%;
+    }
+
+    .visit-image img {
+        width: 100%;
+        max-width: 360px;
+        height: 390px;
+    }
+
+
+    
+
+
+   
+
+    /* ---------------------------------------------
+       8. CAFÉGALLERI PÅ BESØG OS-SIDEN
+       --------------------------------------------- */
+
+    .cafe-gallery-section {
+        margin-top: 35px;
+        padding: 50px 18px;
+    }
+
+    .gallery-header {
+        margin-bottom: 30px;
+    }
+
+    .gallery-header h2 {
+        font-size: 26px;
+    }
+
+    .gallery-description {
+        font-size: 15px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+
+    /* ---------------------------------------------
+       9. BESØG OS – INFORMATION OG KORT
+       --------------------------------------------- */
+
+    .besoeg-sektion {
+        padding: 45px 16px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .besoeg-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .besoeg-venstre,
+    .besoeg-hoejre {
+        gap: 24px;
+    }
+
+    .info-kort {
+        padding: 26px 22px;
+    }
+
+    .info-titel {
+        font-size: 22px;
+    }
+
+    .info-undertitel {
+        font-size: 16px;
+    }
+
+    .info-tekst,
+    .info-tekst-fed {
+        font-size: 15px;
+    }
+
+    .maps-knap {
+        font-size: 14px;
+        padding: 13px 22px;
+    }
+
+    .kort-ramme {
+        height: 300px;
+    }
+
+    .event-kort {
+        padding-bottom: 150px;
+    }
+
+    .event-bjerg {
+        width: 520px !important;
+        right: -100px !important;
+        bottom: -300px !important;
+    }
+
+
+
+
+
+/* -- rækkefølgen på infokorten på besøg os siden -- */
+
+@media (max-width: 768px) {
+    /* 1. Gør hoved-containeren til en lodret flex-boks */
+    .besoeg-grid { /* Tjek at dette klassenavn matcher din ydre container */
+        display: flex;
+        flex-direction: column;
+        gap: 24px; /* Afstand mellem boksene på mobil */
+    }
+
+    /* 2. Opløs kolonnerne visuelt på mobil, så deres indhold kan blandes */
+    .besoeg-venstre,
+    .besoeg-hoejre {
+        display: contents;
+    }
+
+    /* 3. Bestem den præcise rækkefølge på mobil */
+    .besoeg-venstre .info-kort:nth-child(1) {
+        order: 1; /* Boks 1: Find os */
+    }
+
+    .kort-ramme {
+        order: 2; /* Kortet rykkes op lige under Find os */
+    }
+
+    .besoeg-venstre .info-kort:nth-child(2) {
+        order: 3; /* Boks 2: Åbningstider */
+    }
+
+    .besoeg-venstre .info-kort:nth-child(3) {
+        order: 4; /* Boks 3: Har du spørgsmål? */
+    }
+
+    .event-kort {
+        order: 5; /* Boks 4: Arrangementer & Events */
+    }
+
+}
+
+
+
+
+
+/* -- FOOTER -- */
+
+    .site-footer {
+
+        padding: 50px 22px; /* Reducerer footerens indvendige afstand på mobil. */
+
+        overflow-x: hidden; /* Skjuler indhold, der går ud over footerens vandrette kanter. */
+
+    }
+
+    .footer-top {
+
+        display: flex; /* Bruger Flexbox til at organisere logo og copyright. */
+
+        flex-direction: column; /* Placerer logo og copyright under hinanden. */
+
+        align-items: center; /* Centrerer logo og copyright vandret. */
+
+        text-align: center; /* Centrerer teksten, også hvis den fylder flere linjer. */
+
+        gap: 14px; /* Tilføjer afstand mellem logo og copyright. */
+
+        padding-bottom: 24px; /* Tilføjer afstand under footerens øverste indhold. */
+
+    }
+
+    .footer-logo img {
+
+        height: 48px; /* Reducerer logoets højde i footeren. */
+
+        margin: 0 auto; /* Centrerer logoet vandret. */
+
+    }
+
+    .footer-copyright {
+
+        font-size: 14px; /* Reducerer copyright-tekstens størrelse. */
+
+        width: 100%; /* Lader copyright-teksten fylde hele bredden. */
+
+        text-align: center; /* Centrerer copyright-teksten. */
+
+    }
+
+
+    .footer-divider {
+
+        margin-bottom: 30px; /* Tilføjer afstand under den vandrette skillelinje. */
+
+    }
+
+  .site-footer .footer-info {
+    
+        display: flex !important; /* Ændrer footerens informationslayout til Flexbox og overskriver tidligere display-regler. */
+
+        flex-direction: column !important; /* Placerer footerens informationer lodret under hinanden. */
+
+        gap: 28px; /* Tilføjer afstand mellem informationsområderne. */
+        
+        width: 100%; /* Lader informationsområdet fylde hele bredden. */
+        
+        text-align: left; /* Venstrejusterer informationsteksten. */
+
+    }
+
+    .site-footer .footer-block,
+
+    .site-footer .footer-events {
+
+        width: 100% !important; /* Sørger for, at begge områder fylder hele bredden. */
+
+        max-width: 100% !important; /* Fjerner eventuelle begrænsninger på bredden. */
+
+        grid-column: auto !important; /* Nulstiller tidligere placering i CSS Grid. */
+
+        grid-row: auto !important; /* Nulstiller tidligere placering i CSS Grid. */
+
+        font-size: 15px; /* Tilpasser tekststørrelsen i footerens informationsområder. */
+
+    }
+
+    .footer-heading {
+
+        font-size: 18px; /* Tilpasser overskrifternes størrelse i footeren. */
+
+    }
+    
+    .scroll-top-bar {
+
+        padding: 16px 16px; /* Angiver indvendig afstand omkring scroll-to-top-knappen. */
+
+    }
+
+    .scroll-top-btn {
+
+        width: 60px; /* Giver scroll-to-top-knappen en bredde på 60px. */
+     
+        height: 60px; /* Giver scroll-to-top-knappen en højde på 60px. */
+
+    }
+}
+
+/* #endregion */
+
+
+
+
+
+/* #region SEKTION 3: MOBIL SWIPE-CAROUSEL & NAVIGATIONSSTREG (Under 768px) */
+
+/* Gælder kun på skærme, der er 768px brede eller mindre, så menuen tilpasses mobil og mindre tablets. */
+@media (max-width: 768px) {
+
+
+
+
+  /* Sørger for, at sektionerne ikke skaber vandret scroll på hele hjemmesiden. */
+  .klassikere-sektion,
+  #signatur {
+    overflow-x: hidden; /* Skjuler indhold, der går ud over sektionernes vandrette kanter. */
+  }
+
+  /* Omdanner både 3- og 4-kolonne menugrid til en vandret række med swipe-funktion. */
+  .menu-cards-grid,
+  .menu-cards-grid.grid-4 {
+    display: flex !important; /* Ændrer layoutet fra grid til flex, så kortene placeres ved siden af hinanden. !important sikrer, højere prioritet end andre CSS-regler. */
+
+    flex-wrap: nowrap; /* Forhindrer kortene i at hoppe ned på en ny linje, så de bliver på én vandret række. */
+
+    overflow-x: auto; /* Gør det muligt at swipe vandret mellem menukortene, når de ikke alle kan være på skærmen. */
+
+    scroll-snap-type: x mandatory; /* Får kortene til automatisk at stoppe på bestemte positioner, når brugeren swiper. */
+
+    scroll-behavior: smooth; /* Gør bevægelsen mellem kortene mere glidende. */
+
+    gap: 16px; /* Tilføjer 16px afstand mellem de enkelte menukort. */
+
+    padding-inline: 15vw; /* Tilføjer luft i begge sider af rækken, så brugeren også kan se lidt af nabokortene. (vw = Viewport Width) */
+
+    padding-bottom: 24px; /* Tilføjer plads under kortene, så navigationsstregen får plads. */
+
+    margin-inline: 0; /* Fjerner eventuelle vandrette marginer fra desktop-layoutet. */
+
+    max-width: 100%; /* Sørger for, at carousel-rækken ikke bliver bredere end skærmen. */
+
+    /* Tilpasser navigationsstregen til Firefox-browseren. */
+    scrollbar-width: thin; /* Gør navigationsstregen tyndere, så den fylder mindre visuelt. */
+
+    scrollbar-color: #2b2b2b rgba(0, 0, 0, 0.15); /* Gør selve navigationsstregen mørkegrå og baggrundssporet lysegråt. */
+  }
+
+  /* Indstiller størrelsen og placeringen af hvert enkelt menukort på mobil. */
+  .menu-card {
+    flex: 0 0 70vw; /* Giver hvert kort en fast bredde på 70% af skærmens bredde og forhindrer det i at blive klemt sammen. */
+
+    width: 70vw; /* Angiver også kortets bredde til 70% af skærmens bredde. */
+
+    max-width: 300px; /* Sørger for, at kortene aldrig bliver bredere end 300px. */
+
+    scroll-snap-align: center; /* Sørger for, at hvert kort placeres i midten af skærmen, når brugeren slipper sit swipe. */
+  }
+
+
+
+
+
+  /* --- NAVIGATIONSSTREGEN UNDER KORTENE --- */
+
+  /* Tilpasser højden på navigationsstregen */
+  .menu-cards-grid::-webkit-scrollbar {
+    height: 4px; /* Gør navigationsstregen 4px høj, så den fremstår diskret under menukortene. */
+  }
+
+  /* Indstiller baggrundssporet bag navigationsstregen. */
+  .menu-cards-grid::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.15); /* Giver baggrundssporet en gennemsigtig lysegrå farve. */
+
+    border-radius: 10px; /* Afrunder kanterne på baggrundssporet. */
+
+    margin-inline: 25vw; /* Gør navigationsstregen kortere og centrerer den under menukortene. */
+  }
+
+  /* Indstiller selve den mørke streg, som viser brugerens placering i rækken. */
+  .menu-cards-grid::-webkit-scrollbar-thumb {
+    background: #2b2b2b; /* Giver navigationsstregen en mørkegrå farve, så den står tydeligt frem. */
+
+    border-radius: 10px; /* Afrunder navigationsstregens kanter, så den får et blødere udtryk. */
+  }
+}
+
+/* #endregion */
