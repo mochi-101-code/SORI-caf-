@@ -17,7 +17,7 @@
     display: flex; /* Sætter logoet og menuen ved siden af hinanden på én linje. */
     align-items: center; /* Sørger for, at logoet og teksten står helt lige ud for hinanden i højden. */
     padding: 30px 60px; /* Giver luft indvendigt, -30px foroven/forneden, og 60px i siderne. */
-    font-family: 'Montserrat', sans-serif; /* Bestemmer skrifttypen i menuen. */
+    font-family: 'Montserrat'; /* Bestemmer skrifttypen i menuen. */
 }
 .logo img {
     height: 60px; /* Hvor stor logoet skal være */
@@ -137,7 +137,7 @@
 }
 
 .univers-label {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Montserrat';
     display: block;
     font-size: 16px;
     font-weight: 400;
@@ -146,7 +146,7 @@
 }
 
 .univers-title {
-    font-family: 'Playfair Display', serif; /* Matcher serif-overskriften på dit billede */
+    font-family: 'Playfair Display'; 
     font-size: 20px;
     font-weight: 700;
     line-height: 1.25;
@@ -155,7 +155,7 @@
 }
 
 .univers-intro {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Montserrat';
     font-size: 15px;
     font-style: italic;
     color: #8F9379;
@@ -164,7 +164,7 @@
 }
 
 .univers-body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Montserrat'; 
     font-size: 13px;
     font-weight: 400;
     color: #2E3A2A;
@@ -173,7 +173,7 @@
 }
 
 .univers-highlight {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Montserrat'; 
     font-size: 15px;
     font-weight: 600;
     color: #2c382d;
@@ -219,7 +219,7 @@
     }
 
     .univers-title {
-        font-family: 'Montserrat', sans-serif; /* Skifter tilbage til din oprindelige font på desktop (fjern linjen hvis du vil beholde serif) */
+        font-family: 'Montserrat'; 
         font-size: 62px;
         font-weight: 600;
         margin-bottom: 26px;
@@ -265,7 +265,7 @@
 
 /* Styling af sektionens hovedoverskrift */
 .menu-main-title {
-    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-family: 'Montserrat'; /* Bruger Montserrat som skrifttype */
     font-size: 46px; /* Bestemmer overskriftens størrelse */
     font-weight: 600; /* Gør overskriften halvfed */
     color: #253326; /* Giver overskriften en mørkegrøn farve */
@@ -274,7 +274,7 @@
 
 /* Styling af teksten under hovedoverskriften */
 .menu-subtitle {
-    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-family: 'Montserrat'; /* Bruger Montserrat som skrifttype */
     font-size: 20px; /* Bestemmer undertitlens størrelse */
     font-weight: 400; /* Giver teksten normal tykkelse */
     color: #2c382d; /* Giver teksten en mørkegrøn farve */
@@ -283,7 +283,7 @@
 
 /* Styling af overskrifterne over menukortene */
 .menu-category-title {
-    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-family: 'Playfair Display'; /* Bruger PlayFair Display som skrifttype */
     font-size: 44px; /* Bestemmer kategorioverskriftens størrelse */
     font-weight: 600; /* Gør overskriften halvfed */
     color: #253326; /* Giver overskriften en mørkegrøn farve */
@@ -342,7 +342,7 @@
 
 /* Styling af navnet på retten */
 .card-title {
-    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-family: 'Playfair Display'; /* Bruger Playfair Display som skrifttype */
     font-size: 24px; /* Bestemmer rettens overskriftstørrelse */
     font-weight: 600; /* Gør overskriften halvfed */
     color: #253326; /* Giver overskriften en mørkegrøn farve */
@@ -351,7 +351,7 @@
 
 /* Styling af beskrivelsen af retten */
 .card-desc {
-    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-family: 'Montserrat'; /* Bruger Montserrat som skrifttype */
     font-size: 20px; /* Bestemmer beskrivelsens skriftstørrelse */
     line-height: 1.5; /* Giver ekstra lodret afstand mellem tekstlinjerne */
     color: #555b55; /* Giver beskrivelsen af alle kort, en afdæmpet grågrøn farve */
@@ -360,7 +360,7 @@
 
 /* Styling og placering af prisen */
 .card-price {
-    font-family: 'Cormorant Garamond', serif; /* Bruger Cormorant Garamond som skrifttype */
+    font-family: 'Playfair Display'; /* Bruger Playfair Display som skrifttype */
     font-size: 24px; /* Bestemmer prisens skriftstørrelse */
     font-weight: 600; /* Gør prisen halvfed */
     color: #253326; /* Giver prisen en mørkegrøn farve */
@@ -379,7 +379,7 @@
     display: inline-block; /* Gør det muligt at tilføje bredde og højde omkring linket */
     background-color: #dfd2be; /* Bestemmer knappens baggrundsfarve */
     color: #253326; /* Bestemmer tekstens farve */
-    font-family: 'Montserrat', sans-serif; /* Bruger Montserrat som skrifttype */
+    font-family: 'Montserrat'; /* Bruger Montserrat som skrifttype */
     font-size: 25px; /* Bestemmer tekstens størrelse */
     font-weight: 500; /* Giver teksten en mellemtyk skrift */
     text-decoration: none; /* Fjerner understregningen fra linket */
@@ -415,7 +415,7 @@
 
 /* Overskriften for sektionen med bæredygtige værdier. */
 .values-main-title {
-    font-family: 'Cormorant Garamond', serif; /* Vælger skrifttypen til overskriften. */
+    font-family: 'Playfair Display'; /* Vælger skrifttypen til overskriften. */
     font-size: 62px; /* Før: 48px */
     font-weight: 600; /* Bestemmer tykkelsen på overskriften. */
     color: #2c382d; /* Giver overskriften en mørkegrøn farve. */
@@ -457,7 +457,7 @@
 
 /* Overskriften til den enkelte bæredygtige værdi. */
 .value-title {
-    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
     font-size: 25px; /* Før: 20px */
     font-weight: 600; /* Gør overskriften tydeligere. */
     color: #2c382d; /* Giver teksten en mørkegrøn farve. */
@@ -466,7 +466,7 @@
 
 /* Beskrivende tekst under hver bæredygtig værdi. */
 .value-desc {
-    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
     font-size: 18px; /* Før: 14px */
     font-weight: 400; /* Giver teksten normal tykkelse. */
     color: #555b55; /* Giver teksten en afdæmpet mørkegrå farve. */
@@ -548,7 +548,7 @@
 
 /* Hovedoverskriften i Kig forbi SORI-sektionen. */
 .visit-title {
-    font-family: 'Cormorant Garamond', serif; /* Vælger skrifttypen til overskriften. */
+    font-family: 'Playfaoir Display'; /* Vælger skrifttypen til overskriften. */
     font-size: 65px; /* Skriftstørrelsen på (Kig forbi SORI) */
     font-weight: 600; /* Bestemmer overskriftens tykkelse. */
     color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
@@ -557,7 +557,7 @@
 
 /* Undertitlen under hovedoverskriften. */
 .visit-subtitle {
-    font-family: sans-serif; /* Vælger en sans-serif skrifttype. */
+    font-family: 'Montserrat';
     font-size: 30px; /* Bestemmer tekstens størrelse. */
     font-weight: 400; /* Giver teksten normal tykkelse. */
     color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
@@ -572,7 +572,7 @@
     display: inline-block; /* Gør linket muligt at formatere som en knap. */
     background-color: #939b86; /* Giver knappen en afdæmpet grøn baggrund. */
     color: #2E3A2A; /* Bestemmer tekstens farve. */
-    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
     font-size: 20px; /* Bestemmer tekstens størrelse. */
     font-weight: 600; /* Gør knappens tekst tydeligere. */
     text-decoration: none; /* Fjerner standardstregen under linket. */
@@ -693,7 +693,7 @@
    
 /* Bestemmer udseendet af hero-overskriften på siden. */
 .hero-title {
-  font-family: Georgia, 'Times New Roman', serif; /* Vælger en klassisk serif-skrifttype. */
+  font-family: 'Playfair Display'; /* Vælger en klassisk serif-skrifttype. */
   font-size: 110px; /* Bestemmer overskriftens størrelse. */
   color: #2E3A2A; /* Giver overskriften en afdæmpet grøn farve. */
   margin-bottom: 10px; /* Skaber afstand under overskriften. */
@@ -702,7 +702,7 @@
 
 .hero-subtitle { /* Styrer "En sanselig caféoplevelse", der står lige under mit logo på forsiden */
     color: #F6F4EE; /* Gør teksten helt hvid */
-   font-family: 'Montserrat', sans-serif;
+   font-family: 'Montserrat';
     font-size: 43px; /* Gør bogstaverne 50px store */
     font-weight: 500; /* Gør skriften en lille smule kraftigere end normal tekst */
     letter-spacing: 2.0px; /* Lægger en smule ekstra luft mellem hvrt enkelt bogstav */
@@ -741,7 +741,7 @@ html {
   background-color: #d6c8b6; /* Giver pillerne en beige baggrund. */
   color: #2E3A2A; /* Bestemmer tekstens farve. */
   text-decoration: none; /* Fjerner standardunderstregningen fra links. */
-  font-family: 'Montserrat', sans-serif; /* Vælger en sans-serif skrifttype. */
+  font-family: 'Montserrat'; /* Vælger en Montserrat skrifttype. */
   font-size: 20px; /* Bestemmer tekstens størrelse. */
   font-weight: 600; /* Gør teksten tydeligere. */
   line-height: 1.2; /* Bestemmer afstanden mellem tekstlinjer. */
@@ -842,7 +842,7 @@ html {
   padding: 36px 24px; /* Skaber indvendig afstand omkring indholdet. */
   border-radius: 14px; /* Afrunder boksens hjørner. */
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.20); /* Tilføjer en diskret skygge. */
-  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
   color: #2E3A2A; /* Bestemmer tekstens farve. */
   box-sizing: border-box;
   padding: 28px 18px:
@@ -853,7 +853,7 @@ html {
   font-size: 35px; /* Bestemmer overskriftens størrelse. */
   font-weight: 700; /* Gør overskriften fed. */
   margin: 0 0 28px 0; /* Fjerner standardmargener og skaber afstand under overskriften. */
-  font-family: 'Cormorant Garamond', Georgia, serif; /* Vælger skrifttypen til overskriften. */
+  font-family: 'Playfair Display' /* Vælger skrifttypen til overskriften. */
   line-height: 1.2; /* Linjeafstanden er normal */
   overflow-wrap: break-word;  
 }
@@ -920,7 +920,7 @@ html {
 
 /* Overskriften i allergensektionen. */
 .allergener-titel {
-  font-family: 'Cormorant Garamond', Georgia, serif; /* Vælger skrifttypen til overskriften. */
+  font-family: 'Playfair Display'; /* Vælger skrifttypen til overskriften. */
   font-size: 45px; /* Bestemmer overskriftens størrelse. */
   font-weight: 700; /* Gør overskriften fed. */
   color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
@@ -929,7 +929,7 @@ html {
 
 /* Brødteksten med allergeninformation. */
 .allergener-tekst {
-  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
   font-size: 18px; /* Bestemmer tekstens størrelse. */
   line-height: 1.7; /* Skaber luft mellem tekstlinjerne. */
   color: #2E3A2A; /* Bestemmer tekstens farve. */
@@ -947,7 +947,7 @@ html {
 
 /* Hvid overskrift til Besøg os-hero */
 .hero-title-light {
-  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; /* Vælger en serif-skrifttype til overskriften. */
+  font-family: 'Playfair Display';
   font-size: 80px; /* Bestemmer overskriftens størrelse. */
   color: #ffffff; /* Gør overskriften hvid. */
   margin-bottom: 16px; /* Skaber afstand under overskriften. */
@@ -956,7 +956,7 @@ html {
 
 /* Hvid undertekst der bryder pænt på to linjer */
 .hero-subtitle-light {
-  font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+  font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
   font-size: 25px; /* Bestemmer undertekstens størrelse. */
   line-height: 1.6; /* Skaber luft mellem tekstlinjerne. */
   color: #ffffff; /* Gør teksten hvid. */
@@ -1030,7 +1030,7 @@ html {
 font-size: 20px;
 line-height: 1.7;
 color: #2E3A2A;
-font-family: 'Montserrat', sans-serif;
+font-family: 'Montserrat';
 }
 
 /* Grid-systemet, der placerer billederne i galleriet */
@@ -1140,7 +1140,7 @@ font-family: 'Montserrat', sans-serif;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
   text-align: left;
   color: #1a1a1a;
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat';
 }
 
 /* Overskrift i informationskortene */
@@ -1342,7 +1342,7 @@ html {
 
 /* Udseendet af copyright-teksten i footeren. */
 .footer-copyright {
-    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
     font-size: 18px; /* Større og mere læselig tekst */
     font-weight: 400; /* Giver teksten normal tykkelse. */
     color: #2c382d; /* Giver teksten en mørkegrøn farve. */
@@ -1372,7 +1372,7 @@ html {
 
 /* Grundudseendet for de enkelte informationsblokke i footeren. */
 .footer-block {
-    font-family: 'Montserrat', sans-serif; /* Vælger skrifttypen Montserrat. */
+    font-family: 'Montserrat'; /* Vælger skrifttypen Montserrat. */
     font-size: 18px; /* Øget skriftstørrelse for bedre læsbarhed */
     line-height: 1.75; /* Skaber luft mellem tekstlinjerne. */
     color: #2c382d; /* Giver teksten en mørkegrøn farve. */
@@ -1786,7 +1786,7 @@ html {
         align-items: center;
         text-decoration: none;
         color: #3e352b;
-        font-family: 'Montserrat', sans-serif;
+        font-family: 'Montserrat';
         font-size: 20px;
         font-weight: 400;
         padding: 24px 0;
