@@ -548,7 +548,7 @@
 
 /* Hovedoverskriften i Kig forbi SORI-sektionen. */
 .visit-title {
-    font-family: 'Playfaoir Display'; /* Vælger skrifttypen til overskriften. */
+    font-family: 'Playfair Display'; /* Vælger skrifttypen til overskriften. */
     font-size: 65px; /* Skriftstørrelsen på (Kig forbi SORI) */
     font-weight: 600; /* Bestemmer overskriftens tykkelse. */
     color: #2E3A2A; /* Giver teksten en mørkegrøn farve. */
